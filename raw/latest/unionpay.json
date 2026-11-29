@@ -11,7 +11,7 @@
   "requests": [
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-11-29T03:12:08.192639Z",
+      "fetched_at_utc": "2026-11-29T08:41:07.482057Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -27,15 +27,15 @@
           "alt-svc": "h3=\":443\"; ma=2592000,h3-29=\":443\"; ma=2592000,h3-Q050=\":443\"; ma=2592000,quic=\":443\"; ma=2592000; v=\"46,43\"",
           "content-encoding": "br",
           "content-type": "application/json",
-          "date": "Sun, 29 Nov 2026 03:12:07 GMT",
+          "date": "Sun, 29 Nov 2026 08:41:06 GMT",
           "eo-cache-status": "MISS",
-          "eo-log-uuid": "12991384737850842214",
-          "etag": "W/\"6b0b9796-216c9\"",
-          "last-modified": "Sun, 29 Nov 2026 03:10:14 GMT",
+          "eo-log-uuid": "9147251556471949087",
+          "etag": "W/\"6b0be4ee-216c9\"",
+          "last-modified": "Sun, 29 Nov 2026 08:40:14 GMT",
           "server": "TencentEdgeOne",
-          "set-cookie": "tgw_l7_route=4059adb72488401b4997d38e45906225; Expires=Sun, 29-Nov-2026 03:42:07 GMT; Path=/"
+          "set-cookie": "tgw_l7_route=4463820afa6e1a580b8a21989312f26d; Expires=Sun, 29-Nov-2026 09:11:07 GMT; Path=/"
         },
-        "primary_ip": "43.152.182.46",
+        "primary_ip": "43.174.250.58",
         "status_code": 200,
         "url": "https://www.unionpayintl.com/upload/jfimg/20261129.json"
       }
