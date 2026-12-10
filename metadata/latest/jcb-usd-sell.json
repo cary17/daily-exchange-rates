@@ -1,19 +1,19 @@
 {
-  "fetched_at_utc": "2026-12-09T03:44:48.925126Z",
+  "fetched_at_utc": "2026-12-10T03:41:32.951437Z",
   "pair_count": 162,
   "provider": "jcb-usd-sell",
   "quote_column": "Sell",
   "rate_data_policy": "reciprocal truncated to 100 significant digits with ROUND_DOWN; the truncated value is not the exact reciprocal",
   "rate_formula": "1 / displayed Sell quote",
   "rate_fraction_policy": "rateNumerator/rateDenominator is the exact reduced rational reciprocal of the displayed decimal",
-  "requested_date": "2026-12-09",
+  "requested_date": "2026-12-10",
   "response_dates": [
     {
-      "date": "2026-12-09",
-      "file": "usd12092026.html"
+      "date": "2026-12-10",
+      "file": "usd12102026.html"
     }
   ],
   "source_urls": [
-    "https://www.jcb.jp/rate/usd12092026.html"
+    "https://www.jcb.jp/rate/usd12102026.html"
   ]
 }
