@@ -1,14 +1,14 @@
 {
   "derived": false,
-  "fetched_at_utc": "2026-12-10T03:41:32.951437Z",
+  "fetched_at_utc": "2026-12-11T03:41:42.742112Z",
   "pair_count": 15,
   "provider": "jcb-jpy",
   "rate_data_policy": "displayed decimal preserved exactly; no reciprocal or rounding",
   "rate_formula": "published JPY per one transCur unit",
-  "requested_date": "2026-12-10",
+  "requested_date": "2026-12-11",
   "response_dates": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-11",
       "file": "jpy.html"
     }
   ],
