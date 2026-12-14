@@ -1,19 +1,19 @@
 {
-  "curDate": "2026-12-11",
+  "curDate": "2026-12-14",
   "exchangeRateJson": [
     {
       "baseCur": "JPY",
-      "rateData": 161.782,
+      "rateData": 161.671,
       "transCur": "USD"
     },
     {
       "baseCur": "JPY",
-      "rateData": 174.194,
+      "rateData": 174.404,
       "transCur": "EUR"
     },
     {
       "baseCur": "JPY",
-      "rateData": 208.875,
+      "rateData": 208.855,
       "transCur": "GBP"
     },
     {
@@ -23,17 +23,17 @@
     },
     {
       "baseCur": "JPY",
-      "rateData": 24.347,
+      "rateData": 24.32,
       "transCur": "CNY"
     },
     {
       "baseCur": "JPY",
-      "rateData": 124.911,
+      "rateData": 124.903,
       "transCur": "SGD"
     },
     {
       "baseCur": "JPY",
-      "rateData": 105.129,
+      "rateData": 105.534,
       "transCur": "AUD"
     },
     {
@@ -43,17 +43,17 @@
     },
     {
       "baseCur": "JPY",
-      "rateData": 4.768,
+      "rateData": 4.783,
       "transCur": "THB"
     },
     {
       "baseCur": "JPY",
-      "rateData": 4.921,
+      "rateData": 4.917,
       "transCur": "TWD"
     },
     {
       "baseCur": "JPY",
-      "rateData": 39.101,
+      "rateData": 38.873,
       "transCur": "MYR"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "baseCur": "JPY",
-      "rateData": 2.529,
+      "rateData": 2.53,
       "transCur": "PHP"
     },
     {
@@ -73,7 +73,7 @@
     },
     {
       "baseCur": "JPY",
-      "rateData": 112.434,
+      "rateData": 112.563,
       "transCur": "CAD"
     }
   ]
