@@ -8,7 +8,7 @@
     "forbidden_threshold": 3
   },
   "archive": {
-    "retain_months": 3,
+    "retain_months": 0,
     "volume_bytes": 1992294400
   },
   "providers": {

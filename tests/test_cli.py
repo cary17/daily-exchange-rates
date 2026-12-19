@@ -52,6 +52,20 @@ class CliTests(unittest.TestCase):
             path.write_text(json.dumps(config))
             self.assertEqual(load_config(path)["providers"]["visa"]["recovery_rounds"], 0)
 
+    def test_archive_retention_may_be_zero(self):
+        config = load_config(None)
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "providers.json"
+            for value in (-1, True, "2", 1.5):
+                with self.subTest(value=value):
+                    config["archive"]["retain_months"] = value
+                    path.write_text(json.dumps(config))
+                    with self.assertRaisesRegex(ValueError, "retain_months"):
+                        load_config(path)
+            config["archive"]["retain_months"] = 0
+            path.write_text(json.dumps(config))
+            self.assertEqual(load_config(path)["archive"]["retain_months"], 0)
+
     def test_blank_dates_use_beijing_today(self):
         with patch("exchange_rates.cli.beijing_today", return_value=date(2026, 10, 3)):
             self.assertEqual(dates("", ""), (date(2026, 10, 3), date(2026, 10, 3)))

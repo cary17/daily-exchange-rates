@@ -54,19 +54,12 @@ curl -fL https://raw.githubusercontent.com/cary17/daily-exchange-rates/data/late
 | 每日原始响应或分片索引 | `raw/history/YYYY/MM/name/YYYY-MM-DD.json` |
 | 最新元数据 | `metadata/latest/name.json` |
 | 每日元数据 | `metadata/history/YYYY/MM/name/YYYY-MM-DD.json` |
-| 最近三个月的月包 | `history/YYYY/MM/YYYY-MM.tar.gz`，大包可能分卷 |
 
 Visa、Mastercard 的原始响应按索引中的 `parts_directory` 和 `parts` 读取分片，索引包含大小和 SHA256。银联、JCB 的原始响应为单文件 JSON 封装；JCB USD 三份原始记录均保留完整 USD 页面及其三列数据；JPY 直接采集时保留 JPY 页面，重建时保留用于计算的 USD 页面。
 
-单文件超过 100 MiB 时使用 Git LFS，原始链接可能返回指针而非文件内容。需要完整数据副本时，先安装 Git LFS，再克隆 `data` 分支：
-
-```sh
-git clone --single-branch --branch data https://github.com/cary17/daily-exchange-rates.git rates-data
-```
-
 ## 历史归档
 
-月包和年包均包含汇率、原始响应及元数据。已归档明细从 `data` 分支移除；该分支仅保留最近三个已归档日历月的月包，全部月包和年包从 [Releases](https://github.com/cary17/daily-exchange-rates/releases) 下载。
+月包和年包均包含汇率、原始响应及元数据。已归档明细从 `data` 分支移除，全部月包和年包从 [Releases](https://github.com/cary17/daily-exchange-rates/releases) 下载。
 
 - 月包标题为 `YYYY-MM 汇率月包`，标签 `rates-YYYY-MM`；年包标题为 `YYYY 汇率年包`，标签 `rates-YYYY`。
 - 每个 Release 的附件说明列出数据包、manifest 和 sha256 的用途。manifest 是包内文件、日期和卡组织清单；sha256 仅用于校验，不是汇率数据。

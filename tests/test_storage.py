@@ -52,6 +52,23 @@ class StorageTests(unittest.TestCase):
         self.assertEqual(sha256(artifact.archive), before)
         self.assertEqual(self.store.verify_archives(), 1)
 
+    def test_zero_retention_keeps_archives_only_in_releases(self):
+        store = DataStore(self.root, self.backend, retain_months=0)
+        day = date(2026, 9, 30)
+        store.save_day(result(day))
+        self.assertEqual(store.archive_due(date(2026, 10, 3)), (["2026-09"], False))
+        self.assertFalse(store.month_artifact(2026, 9).exists)
+        self.assertFalse((self.root / "history/2026/09").exists())
+        self.assertTrue(self.backend.has("2026-09"))
+        store.save_day(result(day, rate=8))
+        self.assertFalse(store.month_artifact(2026, 9).exists)
+        with tempfile.TemporaryDirectory() as temporary:
+            mapping = self.backend.materialize("2026-09", Path(temporary))
+            with tarfile.open(mapping["2026-09.tar.gz"], "r:gz") as archive:
+                body = json.loads(archive.extractfile("history/2026/09/visa/2026-09-30.json").read())
+        self.assertEqual(body["exchangeRateJson"][0]["rateData"], 8)
+        self.assertEqual(store.archive_due(date(2026, 10, 3)), ([], False))
+
     def test_month_supplement_preserves_other_providers(self):
         day = date(2026, 9, 30)
         self.store.save_day(result(day, "visa", 7))

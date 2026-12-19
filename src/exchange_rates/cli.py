@@ -55,8 +55,10 @@ def load_config(path: Path | None) -> dict:
     archive = config.get("archive", {})
     for name in ("retain_months", "volume_bytes"):
         value = archive.get(name, 3 if name == "retain_months" else 1900 * 1024 ** 2)
-        if isinstance(value, bool) or not isinstance(value, int) or value <= 0:
-            raise ValueError(f"archive.{name} must be a positive integer")
+        minimum = 0 if name == "retain_months" else 1
+        if isinstance(value, bool) or not isinstance(value, int) or value < minimum:
+            raise ValueError(f"archive.{name} must be a non-negative integer" if name == "retain_months"
+                             else "archive.volume_bytes must be a positive integer")
     if archive.get("volume_bytes", 1900 * 1024 ** 2) > 1900 * 1024 ** 2:
         raise ValueError("archive.volume_bytes exceeds the supported Release asset size")
     for provider in provider_ids():
