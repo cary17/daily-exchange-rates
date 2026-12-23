@@ -1,5 +1,5 @@
 {
-  "fetched_at_utc": "2026-12-22T08:41:34.455789Z",
+  "fetched_at_utc": "2026-12-23T03:12:37.360079Z",
   "pair_count": 2400,
   "provider": "unionpay",
   "rate_direction": "base currency per one transaction currency",
@@ -9,17 +9,17 @@
     "rounds": 0,
     "unit": "file"
   },
-  "requested_date": "2026-12-22",
+  "requested_date": "2026-12-23",
   "response_dates": [
     {
       "fields": {
-        "curDate": "2026-12-22"
+        "curDate": "2026-12-23"
       },
       "request_index": 0
     }
   ],
   "response_dates_index": "final_successful_responses",
   "source_urls": [
-    "https://www.unionpayintl.com/upload/jfimg/20261222.json"
+    "https://www.unionpayintl.com/upload/jfimg/20261223.json"
   ]
 }
