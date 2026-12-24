@@ -2,7 +2,7 @@
   "catalog_requests": [
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:21.710701Z",
+      "fetched_at_utc": "2026-12-24T22:15:11.571346Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -18,51 +18,17 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:21 GMT",
-          "set-cookie": "_abck=DD39F45DB55B0AC9048B169B1ABC6B65~-1~YAAQcFXIFysZRHqiAQAAaCf5pBHeO30hKnzohtvEAnSAgkPtYNTFyViTafPMsNalvQw2Wn5fqYp5NRDEthAQNYJQiB53a8Pi2yq7LQmZcCcUgTTJpi8kecf86wqdxxD2YhXMtKHl202Ef45KfVjPEDBfzXB4wUPF6vC/sop49dpQ1EFf1qdVeudrGf9uwAqbIsy2DqiFGh68r1pYDtbBA4//7Zqfytam7YuWB27CF8LpFe1Vo2ozIcN+FLOw7uT/Qq3TVefektmgGqqgG05CbJE9UWNgwpl7xtwWq3yaQ2aIvzh4SFMTuymwcjMItXbuAOuq3jCen58LqxAh7KRt71quil2ePdPQLV3RzUS18U6a2BflB0KmpRUjBXLSeYZ2xQ4vXhJ77KqhgPmnbPvJa74q741yPX6pv9EKu4yWdS4EIlLg6qXSizJbwqzrFHWHYTlE4rybjRqtt6rX~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:21 GMT; Max-Age=31536000; Secure, ak_bmsc=263149F77973B59E875326C4C09CE5CC~000000000000000000000000000000~YAAQcFXIFywZRHqiAQAAaCf5pAJtx5HxWFFs5iqgScuRpe0LXKlZmpVhr0YayAthjf9L4FAE455felr26SiGeTzLXpF03j8MON6kt8tSvS/AzXtVnJfnvIjgMORzhAtN3vTnb+chj03rM6+Yqp3YelhsVZCwjb+uDXotC+Kw+pIeJjDV1oComWRuMUXp+XtCHvTbh7xS7o7xZ3v1DbUOBdYUN11VNY/Ik5KwFN1B88ISmqRRF9Dk1/2TqDNw4uAm16cvB/IXxmUC8ryADcHY/Dqq7OeUGS7F/IY9fuJ/zC/h0vlG5WtLsraUQEReZ/sVZg4MPjs1dWELvdEUNPme2jnzviqOjUhrchBRwoaZ9uyeVaDmDL45mkahHTEfYWEwN0Xh3yiKmL4iNMek+T99tIY=; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:21 GMT; Max-Age=7200; HttpOnly, bm_sz=42FCF7418C48DB4DBDA2D9E830BB001B~YAAQcFXIFy0ZRHqiAQAAaCf5pAKZGhQD0lfUXMEcnrJuYtDVOFzjxlVCdS8gbO/Y7X//angQusI11ACtEiPJTJBg9Ke8KFp+X1fQilGFlU9mAAncVCp6p8LHL0NU7eLuGdERgsahzbon7xKfKwKkejPNbXW0ksVb6ToFuKigl1Dp2b4YmuF1u7tAQez2qYOVwYL6HMDlBt2l/EKNrwEZj++Vm4sp3jfCp8ewXu0AbpUUCUmG+YQVPvucF0JpD8sR5Sfvv8hwVKZnOI9hRGxnliPGkrILepLe8T1cBFnZh2OlXuHixNnTk8JL2L+yN/2usC+M2P0sEC12pAfPuqxorl39ZFFgW3gAXCahIgRCL80xBS3mZDFzVlQ+qMJ4KO5hQak27tpYIJvSMB11Af+TmiSumw==~4338487~3748930; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:21 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:11 GMT",
+          "set-cookie": "_abck=87DAD5D3847762300D365836667CD37D~-1~YAAQzAwDF98qb3qiAQAAtFsfqhF16UFkAgenOt8X9yv/rvDWbpGvGpvn5vHtwQEGLc+NHC4UCchXRUVf5ad2zqOlJAJarhp0mcSx3WxyGe07b8IajRNsdbqJpLMgOzLRC5hvi5cMvFk13c0J/TamUXtzvaNrrmqfYCknwlo5vb6YaxwFSRjpnUperC2myvsObIqpCu83+DZMN9eEy8K/EAjCW1Od7OSFj15VPO+leEEt2OTp+O38nmyDC6nCLigCoG975qIop8FCLKmI+qH1QaVwGY2IqXbvsytsavqb4x2LqUxSqRtgCFPx2h4jhaiOqCrd/1CDwynLyqaBDoOUlAIV+INiaCGvmKddMeuRsT3MV1NMemyYJbX17/opS5sG6MRnmy0g9rBBrRU5I0C0E5j74RdWbh6SNIgDC1+hxAJpWge560D860+jX01n2RiiinqCWiUg5vf5eL7h~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:11 GMT; Max-Age=31536000; Secure, ak_bmsc=F996D42323ED0D0961A7180EB1A9E2AF~000000000000000000000000000000~YAAQzAwDF+Aqb3qiAQAAtFsfqgLkHHIL1APPmQPeE9rCkeac6cvJUNLbKNqc7waBN5kZSp4TI02XRyA/eyh9zV6Uk/EHTcWGCnAmgkcT6acbvJh73goFzBBMhoB9yweWpqlrX52e/48wg/jFyPaDLm/eSesapFlPeb4xCPu5UFj1BYhj17jQbsYcxVxgmNs37EZJiSKUDZZdeOodcqW2vw5TVyrBedKVrrqpby53uzbFUyx7TliYtb1Gr7XirgE8EhStE2UrJvCtqSaL5boudAixhkJkMpIu7Y2vvh14T5n5rSpjSn9CxBBUi7zgdn31abSjrweYQXTipJSGUd/LF4dJUOKMys7ybR/nfV2Nxj2br8uutAzMHLQAXavP5MxvKoUO4d9fMphFHkDSTVfmlw==; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:11 GMT; Max-Age=7200; HttpOnly, bm_sz=346DD63312970EF4022D9CFE4542657C~YAAQzAwDF+Eqb3qiAQAAtVsfqgJ48Vjysv6nh03/OAXlDjHKVhkQ0E3GIDQhQrgp5GeKEB5/Uj0ayY99UQJCfxv2374Pspro+R0KjhZYAjwo4GtpF9ppE+mv7vdCg2HxB8j3e/NvNqmGFtwYW9z8Asb/ABZnC8pDbAGcOZqPCRrcLMZGYR/cmmHUtPnU1Gy9eWd4ClXEuleMczd2RhMW9UvuVHqpzfoeuoLaK9Kgym96JbztNL7fpY0bHnDdlqttd6CgRuuHcYCiq0S84/GBHsy36E3nv3KdgfFFdgO2qnuwl3l+Ejn9qZoXrZUUJRVHjD9jWRPMYu67it/waNJJp4zgzD7QH8GXqp1AwOUotQJie2iRL7kpLkjqgiAkY3YURuSkhXbAESHz2b9TvOsD2v8=~4468788~3618628; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:11 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-e80f3ea4003880ed8b83a323a3875548-5fc8efa991b2df4e-01",
+          "traceresponse": "00-3e93e12f66b176b505c3d9ac7ef5f929-1955c71a600059ea-00",
           "vary": "Accept-Encoding",
+          "x-cnection": "close",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6cd12069abe866547cbb3b47fdc860a3",
-          "x-vcap-request-id": "3fac6e96-7f0c-4c74-7980-b823e9476a24",
-          "x-xss-protection": "1; mode=block"
-        },
-        "primary_ip": "23.198.79.154",
-        "status_code": 200,
-        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
-      }
-    },
-    {
-      "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:19.877581Z",
-      "request": {
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "Referer": "https://www.mastercard.com/in/en/personal/get-support/currency-exchange-rate-converter.html"
-        },
-        "method": "GET",
-        "params": {},
-        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
-      },
-      "response": {
-        "body_text": "{\"data\":{\"currencies\":[{\"alphaCd\":\"AFN\",\"currNam\":\"AFGHANISTAN AFGHANI\"},{\"alphaCd\":\"ALL\",\"currNam\":\"ALBANIAN LEK\"},{\"alphaCd\":\"DZD\",\"currNam\":\"ALGERIAN DINAR\"},{\"alphaCd\":\"AOA\",\"currNam\":\"ANGOLAN KWANZA\"},{\"alphaCd\":\"ARS\",\"currNam\":\"ARGENTINE PESO\"},{\"alphaCd\":\"AMD\",\"currNam\":\"ARMENIAN DRAM\"},{\"alphaCd\":\"AWG\",\"currNam\":\"ARUBAN GUILDER\"},{\"alphaCd\":\"AUD\",\"currNam\":\"AUSTRALIAN DOLLAR\"},{\"alphaCd\":\"AZN\",\"currNam\":\"AZERBAIJAN MANAT\"},{\"alphaCd\":\"BSD\",\"currNam\":\"BAHAMIAN DOLLAR\"},{\"alphaCd\":\"BHD\",\"currNam\":\"BAHRAIN DINAR\"},{\"alphaCd\":\"BDT\",\"currNam\":\"BANGLADESH TAKA\"},{\"alphaCd\":\"BBD\",\"currNam\":\"BARBADOS DOLLAR\"},{\"alphaCd\":\"BYN\",\"currNam\":\"BELARUSSIAN RUBLE\"},{\"alphaCd\":\"BZD\",\"currNam\":\"BELIZE DOLLAR \"},{\"alphaCd\":\"BMD\",\"currNam\":\"BERMUDAN DOLLAR\"},{\"alphaCd\":\"BTN\",\"currNam\":\"BHUTANESE NGULTRUM  \"},{\"alphaCd\":\"BOB\",\"currNam\":\"BOLIVIAN BOLIVIANO\"},{\"alphaCd\":\"BAM\",\"currNam\":\"BOSNIAN CONVERTIBLE MARK\"},{\"alphaCd\":\"BWP\",\"currNam\":\"BOTSWANA PULA\"},{\"alphaCd\":\"BRL\",\"currNam\":\"BRAZILIAN REAL\"},{\"alphaCd\":\"BND\",\"currNam\":\"BRUNEI DOLLAR\"},{\"alphaCd\":\"BIF\",\"currNam\":\"BURUNDI FRANC\"},{\"alphaCd\":\"KHR\",\"currNam\":\"CAMBODIAN RIEL\"},{\"alphaCd\":\"CAD\",\"currNam\":\"CANADIAN DOLLAR\"},{\"alphaCd\":\"CVE\",\"currNam\":\"CAPE VERDE ESCUDO\"},{\"alphaCd\":\"XCG\",\"currNam\":\"CARIBBEAN GUILDER\"},{\"alphaCd\":\"KYD\",\"currNam\":\"CAYMAN ISLAND DOLLAR   \"},{\"alphaCd\":\"XOF\",\"currNam\":\"CFA FRANC BCEAO\"},{\"alphaCd\":\"XAF\",\"currNam\":\"CFA FRANC BEAC\"},{\"alphaCd\":\"XPF\",\"currNam\":\"CFP FRANC\"},{\"alphaCd\":\"CLP\",\"currNam\":\"CHILEAN PESO\"},{\"alphaCd\":\"CNY\",\"currNam\":\"CHINA YUAN RENMINBI\"},{\"alphaCd\":\"COP\",\"currNam\":\"COLOMBIAN PESO\"},{\"alphaCd\":\"KMF\",\"currNam\":\"COMOROS FRANC\"},{\"alphaCd\":\"CDF\",\"currNam\":\"CONGOLESE FRANC\"},{\"alphaCd\":\"CRC\",\"currNam\":\"COSTA RICA COLON\"},{\"alphaCd\":\"CUP\",\"currNam\":\"CUBAN PESO\"},{\"alphaCd\":\"CZK\",\"currNam\":\"CZECH KORUNA\"},{\"alphaCd\":\"DKK\",\"currNam\":\"DANISH KRONE\"},{\"alphaCd\":\"DJF\",\"currNam\":\"DJIBOUTI FRANC\"},{\"alphaCd\":\"DOP\",\"currNam\":\"DOMINICAN PESO\"},{\"alphaCd\":\"XCD\",\"currNam\":\"EAST CARIBBEAN DOLLAR\"},{\"alphaCd\":\"EGP\",\"currNam\":\"EGYPTIAN POUND\"},{\"alphaCd\":\"SVC\",\"currNam\":\"EL SALVADOR COLON   \"},{\"alphaCd\":\"ETB\",\"currNam\":\"ETHIOPIA BIRR\"},{\"alphaCd\":\"EUR\",\"currNam\":\"EURO\"},{\"alphaCd\":\"FKP\",\"currNam\":\"FALKLAND ISLAND POUND\"},{\"alphaCd\":\"FJD\",\"currNam\":\"FIJI DOLLAR\"},{\"alphaCd\":\"GMD\",\"currNam\":\"GAMBIA DALASI\"},{\"alphaCd\":\"GEL\",\"currNam\":\"GEORGIAN LARI\"},{\"alphaCd\":\"GHS\",\"currNam\":\"GHANAIAN CEDI\"},{\"alphaCd\":\"GIP\",\"currNam\":\"GIBRALTAR POUND    \"},{\"alphaCd\":\"GBP\",\"currNam\":\"GREAT BRITISH POUND\"},{\"alphaCd\":\"GTQ\",\"currNam\":\"GUATEMALA QUETZAL   \"},{\"alphaCd\":\"GNF\",\"currNam\":\"GUINEA FRANC\"},{\"alphaCd\":\"GYD\",\"currNam\":\"GUYANA DOLLAR\"},{\"alphaCd\":\"HTG\",\"currNam\":\"HAITI GOURDE\"},{\"alphaCd\":\"HNL\",\"currNam\":\"HONDURAS LEMPIRA\"},{\"alphaCd\":\"HKD\",\"currNam\":\"HONG KONG DOLLAR\"},{\"alphaCd\":\"HUF\",\"currNam\":\"HUNGARIAN FORINT\"},{\"alphaCd\":\"ISK\",\"currNam\":\"ICELANDIC KRONA\"},{\"alphaCd\":\"INR\",\"currNam\":\"INDIAN RUPEE\"},{\"alphaCd\":\"IDR\",\"currNam\":\"INDONESIAN RUPIAH\"},{\"alphaCd\":\"IQD\",\"currNam\":\"IRAQ DINAR\"},{\"alphaCd\":\"ILS\",\"currNam\":\"ISRAELI SHEQEL\"},{\"alphaCd\":\"JMD\",\"currNam\":\"JAMAICAN DOLLAR\"},{\"alphaCd\":\"JPY\",\"currNam\":\"JAPANESE YEN\"},{\"alphaCd\":\"JOD\",\"currNam\":\"JORDAN DINAR\"},{\"alphaCd\":\"KZT\",\"currNam\":\"KAZAKHSTAN TENGE    \"},{\"alphaCd\":\"KES\",\"currNam\":\"KENYAN SHILLING\"},{\"alphaCd\":\"KWD\",\"currNam\":\"KUWAITI DINAR      \"},{\"alphaCd\":\"KGS\",\"currNam\":\"KYRGYZSTAN SOM      \"},{\"alphaCd\":\"LAK\",\"currNam\":\"LAOTIAN KIP\"},{\"alphaCd\":\"LBP\",\"currNam\":\"LEBANESE POUND     \"},{\"alphaCd\":\"LSL\",\"currNam\":\"LESOTHO LOTI        \"},{\"alphaCd\":\"LRD\",\"currNam\":\"LIBERIAN DOLLAR\"},{\"alphaCd\":\"LYD\",\"currNam\":\"LIBYA DINAR\"},{\"alphaCd\":\"MOP\",\"currNam\":\"MACAU PATACA \"},{\"alphaCd\":\"MKD\",\"currNam\":\"MACEDONIA DENAR\"},{\"alphaCd\":\"MGA\",\"currNam\":\"MALAGASCY ARIARY\"},{\"alphaCd\":\"MWK\",\"currNam\":\"MALAWI KWACHA       \"},{\"alphaCd\":\"MYR\",\"currNam\":\"MALAYSIAN RINGGIT\"},{\"alphaCd\":\"MVR\",\"currNam\":\"MALDIVE RUFIYAA\"},{\"alphaCd\":\"MRU\",\"currNam\":\"MAURITANIA OUGUIYA NEW\"},{\"alphaCd\":\"MUR\",\"currNam\":\"MAURITIAN RUPEE\"},{\"alphaCd\":\"MXN\",\"currNam\":\"MEXICAN PESO\"},{\"alphaCd\":\"MDL\",\"currNam\":\"MOLDOVA LEU        \"},{\"alphaCd\":\"MNT\",\"currNam\":\"MONGOLIA TUGRIK    \"},{\"alphaCd\":\"MAD\",\"currNam\":\"MOROCCAN DIRHAM\"},{\"alphaCd\":\"MZN\",\"currNam\":\"MOZAMBIQUE METICAL\"},{\"alphaCd\":\"MMK\",\"currNam\":\"MYANMAR KYAT    \"},{\"alphaCd\":\"NAD\",\"currNam\":\"NAMIBIA DOLLAR\"},{\"alphaCd\":\"NPR\",\"currNam\":\"NEPALESE RUPEE  \"},{\"alphaCd\":\"NZD\",\"currNam\":\"NEW ZEALAND DOLLAR\"},{\"alphaCd\":\"NIO\",\"currNam\":\"NICARAGUA CORDOBA ORO\"},{\"alphaCd\":\"NGN\",\"currNam\":\"NIGERIAN NAIRA     \"},{\"alphaCd\":\"NOK\",\"currNam\":\"NORWEGIAN KRONE\"},{\"alphaCd\":\"OMR\",\"currNam\":\"OMAN RIAL\"},{\"alphaCd\":\"PKR\",\"currNam\":\"PAKISTANI RUPEE\"},{\"alphaCd\":\"PAB\",\"currNam\":\"PANAMA BALBOA\"},{\"alphaCd\":\"PGK\",\"currNam\":\"PAPUA NEW GUINEA KINA\"},{\"alphaCd\":\"PYG\",\"currNam\":\"PARAGUAY GUARANI\"},{\"alphaCd\":\"PEN\",\"currNam\":\"PERU NUEVO SOL     \"},{\"alphaCd\":\"PHP\",\"currNam\":\"PHILIPPINE PESO\"},{\"alphaCd\":\"PLN\",\"currNam\":\"POLISH ZLOTY\"},{\"alphaCd\":\"QAR\",\"currNam\":\"QATAR RIAL\"},{\"alphaCd\":\"RON\",\"currNam\":\"ROMANIAN LEU\"},{\"alphaCd\":\"RUB\",\"currNam\":\"RUSSIAN RUBLE\"},{\"alphaCd\":\"RWF\",\"currNam\":\"RWANDA FRANC\"},{\"alphaCd\":\"SHP\",\"currNam\":\"SAINT HELENA POUND\"},{\"alphaCd\":\"WST\",\"currNam\":\"SAMOA TALA    \"},{\"alphaCd\":\"STN\",\"currNam\":\"SAO TOME ANDPRINCIPE DOBRA NEW\"},{\"alphaCd\":\"SAR\",\"currNam\":\"SAUDI ARABIA RIYAL\"},{\"alphaCd\":\"RSD\",\"currNam\":\"SERBIAN DINAR\"},{\"alphaCd\":\"SCR\",\"currNam\":\"SEYCHELLES RUPEE\"},{\"alphaCd\":\"SLE\",\"currNam\":\"SIERRA LEONE SLE\"},{\"alphaCd\":\"SGD\",\"currNam\":\"SINGAPORE DOLLAR\"},{\"alphaCd\":\"SBD\",\"currNam\":\"SOLOMON ISLAND DOLLAR \"},{\"alphaCd\":\"SOS\",\"currNam\":\"SOMALI SHILLING\"},{\"alphaCd\":\"ZAR\",\"currNam\":\"SOUTH AFRICAN RAND\"},{\"alphaCd\":\"KRW\",\"currNam\":\"SOUTH KOREAN WON\"},{\"alphaCd\":\"SSP\",\"currNam\":\"SOUTH SUDAN POUND   \"},{\"alphaCd\":\"LKR\",\"currNam\":\"SRI LANKAN RUPEE\"},{\"alphaCd\":\"SDG\",\"currNam\":\"SUDANESE POUND\"},{\"alphaCd\":\"SRD\",\"currNam\":\"SURINAME DOLLAR     \"},{\"alphaCd\":\"SZL\",\"currNam\":\"SWAZILAND LILANGENI \"},{\"alphaCd\":\"SEK\",\"currNam\":\"SWEDISH KRONA\"},{\"alphaCd\":\"CHF\",\"currNam\":\"SWISS FRANC\"},{\"alphaCd\":\"TWD\",\"currNam\":\"TAIWAN DOLLAR\"},{\"alphaCd\":\"TJS\",\"currNam\":\"TAJIKISTAN SOMONI   \"},{\"alphaCd\":\"TZS\",\"currNam\":\"TANZANIAN SHILLING  \"},{\"alphaCd\":\"THB\",\"currNam\":\"THAI BAHT\"},{\"alphaCd\":\"TOP\",\"currNam\":\"TONGA PAANGA\"},{\"alphaCd\":\"TTD\",\"currNam\":\"TRINIDAD AND TOGABO DOLLAR\"},{\"alphaCd\":\"TND\",\"currNam\":\"TUNISIAN DINAR\"},{\"alphaCd\":\"TRY\",\"currNam\":\"TURKISH LIRA\"},{\"alphaCd\":\"TMT\",\"currNam\":\"TURKMENISTAN MANAT  \"},{\"alphaCd\":\"UGX\",\"currNam\":\"UGANDA SHILLING\"},{\"alphaCd\":\"UAH\",\"currNam\":\"UKRAINIAN HRYVNIA\"},{\"alphaCd\":\"AED\",\"currNam\":\"UNITED ARAB EMIRATES DIRHAM\"},{\"alphaCd\":\"USD\",\"currNam\":\"UNITED STATES DOLLAR\"},{\"alphaCd\":\"UYU\",\"currNam\":\"URUGUAY PESO\"},{\"alphaCd\":\"UZS\",\"currNam\":\"UZBEKISTAN SUM      \"},{\"alphaCd\":\"VUV\",\"currNam\":\"VANUATU VATU        \"},{\"alphaCd\":\"VES\",\"currNam\":\"VENEZUELAN BOLIVAR SOBERANO   \"},{\"alphaCd\":\"VND\",\"currNam\":\"VIETNAM DONG\"},{\"alphaCd\":\"YER\",\"currNam\":\"YEMEN RIAL\"},{\"alphaCd\":\"ZMW\",\"currNam\":\"ZAMBIA KWACHA\"},{\"alphaCd\":\"ZWG\",\"currNam\":\"ZIMBABWE GOLD\"}]}}",
-        "headers": {
-          "content-encoding": "gzip",
-          "content-length": "1886",
-          "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:19 GMT",
-          "set-cookie": "_abck=5625FE7D110F2882349E9363E66A561C~-1~YAAQxQwDF5J/AYqiAQAARCD5pBGe6nJ3LtbDWNckDNWZbCTQmrKEM0fcOVZdKDKAL1Bn/qx7zP/AZh4vOBCmvbgMbYsiXTFk8hRFmJTReX7YfyIR5dMnqw9oDLbEPDlU3wRngVf6MmpdozO0F98GwiQ5f5z/Eg3vQrHFytF+vmxheLzFsgB1ON/LO6v8n9690LTFnAZI8jJu6HpZ8/6zxXz6xsqXhdP1QeOg1G+lQt8w6mog+5b6WfsEU+XCOvxKCAoJs/4/9tJSYCCWGLDfVwemlAQPsTN4m71ffnn0sW1HIR5ecLOX5S1x1r7WxH898n+QiYebHGFduAol5Q6Iyf0KxSnGJfi0LUc/A8Tfc+fWghjtqJv1Ro/hqT8Cz+3+CFUmAMSHtlCTipwa15Lb8e2m5MiSmKSLzVSkHe6xN/TvxXO1ycb3RF4/LaHuBTdvb74njqvWp3PKiIt9~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:19 GMT; Max-Age=31536000; Secure, ak_bmsc=48840CE54B9A972AD8A1BDA1F95F505A~000000000000000000000000000000~YAAQxQwDF5N/AYqiAQAARCD5pALB4Hvu3jEj+8Tzob0sJyxVjBTMB2Abjl00ElB5I5Rk+0+Noe4gmIl4JA4Cas3m358UJB9mugXKr0XV1xwzP6m+m6ZVcgn9W4GKihcz9ZSi3bzRm5adzXoAFrpQG2NQAM76D+mOBDUF7Me6z39Q9q+NRhmYwkD3OXHN0JWeOiy7RJQM7eAjJhFQ4c+eOyuEDLSk4YsXy/zakNtlEQ8LbW3t35n5bDW8xsKYb3cc9Xc8vbE2VWkaKCnuggnEQm+hNFJCZim0cCRw3e+/Q+Swez7yivwf+2RyhzMwN2bkODs8s1KfBnAa9cUlem0GoYhxiHr3Rn5GpBsgdIcAavRuGm/LSbzbWQWwoPr+argSlEoQS6gbQlXhH01w7jEVJeY=; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:19 GMT; Max-Age=7200; HttpOnly, bm_sz=2DF6842CF06B007F5258866B1654512C~YAAQxQwDF5R/AYqiAQAARCD5pAKiYhXv5q1Io9/QY422mjUtl9qws4Pa1D7pWL41Uw/X+/wk9srkO2CRKClPz6wV6MIqsnsI+/cuaDZsrbG1sc6FKg611CBZOFxdbKKKJs7Sfq96PfNU3DuIy7TIA4GrNgXnh+KAejujBMbKARSNHh8TsP/ryvCK/KXn19sgTwLE/DWLVXIxtnas1nGqIPkke8ln098n0VsoK9H4SH8noGWyq4ZP3Qargji3hsqm1DJMz2heveFX2B8suFnBU6bTX6XFBZNi82XQMZDbH4jrW2BV3ccSGCZbbzChtKgfGdM6xas52DnUR0pGpTgYvFkqmRgfMuP+Cf0BGjBFZ2bdT4slsLQ0lU6bOCQwHxZzxLaz0e7Gdr0gdmFmh4yKVy8nig==~3687489~3618885; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:19 GMT; Max-Age=14400",
-          "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
-          "vary": "Accept-Encoding",
-          "x-content-type-options": "nosniff",
-          "x-dt-tracestate": "5c24aa51-2c374e65@dt",
-          "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
+          "x-mc-correlation-id": "fc102702ad875fbfb91ed37f003c7950",
+          "x-vcap-request-id": "a1adaf53-6f60-4441-7d50-325436a6d5ce",
           "x-xss-protection": "1; mode=block"
         },
         "primary_ip": "104.81.165.82",
@@ -72,7 +38,7 @@
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:21.831665Z",
+      "fetched_at_utc": "2026-12-24T22:15:11.118794Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -88,26 +54,26 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:21 GMT",
-          "set-cookie": "_abck=BDBA83E9DBE0685EBC8BCB88F0D18926~-1~YAAQMVHbF9eO0pyiAQAA3Sf5pBEw+G5+psHza28v2F4239XYq1bG3j8HXrN0k1CAok1yyBImzzV5OWUGsVkcS3KsviCmZPmwyFtw6n+457/kqyG1aO269KV9hgHeDvcVl34NLipkW2tZt+FDQ20VjT6413e+lKqtnFMo0CcuzkBMhIVzrzC2WztuE+jNwmiykplLKxJlaGvCJZkbfStxW+TkqZVZlE8a3+s3qrhz8M1/8kb6ezZu23UC6HyirlcOjFeBylhlqwLd+GbRpghX8GT23HLpe/KnlE1z1tojCr6g5umlMlJnsvZ54ZSv1gL1OfNopNdiS1BA9eHOmG/4trZ4YptQFYH4p3ubJRIPwPZKZ3RrpvPveHyRG8jW4B34+DTfeghp/c8LQS3S1HKyiX+3uAg+reuD9DVxXG75HsjzbB0OmrFUAtlr0R0Fc2tjxRwm/8+oeGOXRUFe~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:21 GMT; Max-Age=31536000; Secure, ak_bmsc=7C06437ED14FF794FDD134BCFB766ECE~000000000000000000000000000000~YAAQMVHbF9iO0pyiAQAA3Sf5pAIlTUAUeqbeOyEtP4kvJRXnu6/fPD9yo7SjmZUnqJZKyrMRylkRn/42F6Ve5JPamI/LoEXUqffi8cSbiHXtRJ1rK1VaXbWx1CaZZKIlBrSe0xKH8q3T3ZRyiTIHIZIt0Vrv053+ELO+aZxGsGhS+DPmB8OQVwwiRLJvNHadg3ps13kzErBL4st3/lKiJWJ6I0y31RhCiwBX4T5bTEK34eo3y5wbDZmZuOumNlwNndztMGOdQ/cO6hFS3y8GlXrhtiXKUS9qV/94TAl1WVDTGSMTE668DSNeqhsEk/7TdDcNadmbwvLIiOKqrH64CLSAJhTOyjQia1ImjOT26dOHh/Of2On38e/oKDS3wYwezwgb7PxNIhsnrdm4AS1ACAI=; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:21 GMT; Max-Age=7200; HttpOnly, bm_sz=94582D98CDDBE1CC2DE0689C1A475B1A~YAAQMVHbF9mO0pyiAQAA3Sf5pAIe8mHJx6i7IWDyseYjS0gLR/24CR2gAJ6yG8aV+paiGAxKcz5WPfQBpHle3HY91TNUX3P9JNB9d+50ZcNJIxWDeHxPYBMvfyJhYmlL0PCg83I1gyxGgD/pFnda7tIW1SXdpf8XexXLGh/40+6KEmbyrgQgl8Xq1y5CGtjybBN3bHzQexVF0/Fv4Cw+8g+oorUiPjO+SQDirgVos2ftTm0/NC+NIfQUOUwbes3mMmKJvozqvT3qd5nnkZ+Xmu5NqEzDfd3PEscR9cgaIoN20tnWF9ZlLMimJrpVMPV8bq1TzgorsM/AY2BW0ysz98VsHig/jeSHVCUXZ8/DUAJnWxguJNJ09c9urcZyWF/XJNo1vCzDbKXygVCsLfvFae1+rg==~4338487~3748930; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:21 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:11 GMT",
+          "set-cookie": "_abck=35A3A6F0F0512BC62AC9565B71F91319~-1~YAAQhm0+F6y/9nqiAQAADFofqhEc3B4D1SdV2y9kOO/Xqzh1tpnIXhnt3l7jcjMfR4ERBfYrJdHUEUJJ2Rul+dygKRwJ3aLLozv9FMRhquSTPo1OUTzZrv8IMcWKvKaBbwBR+hZnEpzvNITi787184yW+kfz8uS7K+KbIsncN3cO2ExLNnmymjRgDNTDYGCzChhefhe0euH4Wem8c8l8KN9h+ILT51nI6Ast71kvbn6PA6Vz6/C4CI/nqBZ3P9JbANtAiuCXCmuqmImWuQeAQw2SMgnrDKpofQXvS28OkpbgFqjiCQ8enUnUmQuuWDnm/6MXV8U3+IsakTwHgdGrq+8gDWyePUINJnLMiAOASsTXVdPLLJ04AGg5wa85kbdrNxcOSoFwFubsFvY159noy2Q4I4OJU9WCx530KiZkDWp7x2QXhFSqs09d08xAN4PSZKohPT+/q8H5uEuY~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:11 GMT; Max-Age=31536000; Secure, ak_bmsc=EDC0DE0E3AC0EA2058EB858CC83E2687~000000000000000000000000000000~YAAQhm0+F62/9nqiAQAADFofqgKP6obQoG/GZKjZPPSijbDP97YMn1vWZJ9KBJYG1q7OYJyJfjRrOBa1chOgDQZo/vOL2pf/oeUxDqawJNti/7ClzN9V7Sl/EW6sdj8ccO/9vNDJwmn/+oSCfaEpbn0cZOGGV8qLBxtU9IPekA3U+KmFSTQAuwIJL/ovz03DxwAXkQQeuZ76PZrZn8NTET+D0D9Xi5Ak4fpupy7Q52TPMRGav6v7tCtBYYrj+OkQcy9MlR/h0ntkcDzRYUI0934y2u/L0qotlPwsj48FTSiclFVlRCwQ5M0aTcKk67oTCVAGlMefJ31lXq0EcFOBu/O31kUzssvOIgVOJi3ZgsVNGmryk7jXlFbJTjwvd96yo6tmTfLMUb+Ee40a/JWQ; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:11 GMT; Max-Age=7200; HttpOnly, bm_sz=1D6F168EA5E4E0449F642332D23F8FCE~YAAQhm0+F66/9nqiAQAADFofqgIJjQNvHqQxoAamGAapr68NURAI29SR8HV8IIYolo9aCo0zYK28jqx5ivK2ZxfiZaDTYoGIK8ZkPCkemg9Vwdm6hOpPM90PVqN2MIPFt8aTHIrPcx1UtHSs21sdW9qCEYJCcsBKTptIclfX/l7L/MDgJI198V7rUFSKVN8WaIBChrMbqohbEAABQTOw8CFqq0o/rEny5ZwMEJQ5dl1qNnT4H18ktxuvGHl5PHfCGjkwYJXLCzcbzBr04hdQrrvdOIMBivQtKV58I+d4iY0lfGNalTO0VHk055Ek0neA2JmaIXaQh69Fqj5TTAmAoHJvO9uROR6z2ieoBWY2LPqx7TFJ/9MTkLkd8PkedBrJJxv1t0CjaZk8CTtRiwVCwQ0=~4468788~3618628; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:11 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
+          "traceresponse": "00-a68cb7f36f52cd84df8a0255c1a2a71e-8f93f5d89168bf41-01",
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
+          "x-mc-correlation-id": "5ce9d299a973d0e6a8157181fe439993",
+          "x-vcap-request-id": "1f06a8c8-a977-41ec-5820-7d1e4ae8f602",
           "x-xss-protection": "1; mode=block"
         },
-        "primary_ip": "23.203.89.45",
+        "primary_ip": "2.19.146.88",
         "status_code": 200,
         "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
       }
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:20.460725Z",
+      "fetched_at_utc": "2026-12-24T22:15:11.039064Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -123,26 +89,27 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:20 GMT",
-          "set-cookie": "_abck=02413BAD01013331882285C946C4DED0~-1~YAAQKFHbFxKUH4aiAQAAgyL5pBFBwUldxNYDO8LzPHHHB9aMimbsXBA0hocGccx6AnFc6rZir8YIwKh/JlLGGAx68OUlSpKJCTYZmL4GSA5p50uNOQ4+hH35R8NQzopEGum5W1wC6LKzrMKrcZX2JfJ2LZ87YrNm30jTrZkJn40QUsveEJGK3wplztYhM+M7t17UXoUNvqQ3f7O5ICNLxUyF2JHsHm9/yGPNcWAZnwzyT4ESzIFkYr2h0QVAN5MweddgzE2NJNkrB4CrdAPMdpQo/wOSN16mmttS2mT8n1J8AhICm0Qb8iBocnvLnOSOuriVmk+NfMabtsI9fHHuk+flJoUwfxggQsnhokP8F7c65FAZHrrMsrKS5S0yNOBjcvgj+RCCM6+zpGsmDGukdtyerjJJvfTouT/ghDGG9h8cCCz710E+rtm7p+S4MbZAmlv/T1+hJS/tvbMf~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:20 GMT; Max-Age=31536000; Secure, ak_bmsc=30B78EAEE5D430304802FB8866E5E2C8~000000000000000000000000000000~YAAQKFHbFxOUH4aiAQAAhCL5pAIgSo+nUe+zA1ewoOwuT9wRqi4TN2RvILQvX4OCfmM7br2+uIRAcUIAr7li8OFNOfwbFTKK74E5TlvGtFkLZ9pJkyP5yMv/61vyGr7EQHlqTLitPs80RiX3vV8oMM2vigttwm6r5F4iqU6Q91XtoQoqxx1gf8QN9IiVakqnJ42QB9FtdvOlcQIlLYdsHSyzJl+MDsg8t4bPh3hD1OUrYHWWGe4oEvXxUbQ4qG4/M4iqDqpYoXvXEuAQG3y6dEKLEUkMJNwq5QhLLcGBt3WL4bFLw9hkj5c2WJ3ZP9WM3VifOq1YQz4ds5ArD16TwVjzKr42QCW87m0ocfwInLUcydgSoD+3qj+abfzdlc1xuula4Hiwti8Nfuu3sAw4gw==; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:20 GMT; Max-Age=7200; HttpOnly, bm_sz=FDA59C975E80904BD937F0E23C628949~YAAQKFHbFxSUH4aiAQAAhCL5pAI5QCjf8pm9joSN/NV3EIVEuI7NMLAgZpYUhHAkc/oGQhyh8ybLceUNhHM9rBzX5pGqlAshHQRxAK4OxcnocEIyjzSefz1xHvhWvXm4rYQv1xOMiS37ZdxaPgWJ9heST+h6Hqekh/8M8SJ73cNF/yXceD1ok0JBwcIXyFm1lr10cdsRXr3zKbSFfUqLPCnOONRMARugNnBWm+ODs8MLFboHXJWypauA/4TaFFzUP/xCMT1YJlabs5CcQ+rSNawWpiE/MHpQIgHThrZw/n3hCeHoUWllXpB5Y+hqLJ+niLI8hxYmGHEe36GwP7OISWPN2pjuUciR+cyoY/lv9DVC4MpNZEHoMgr9deDnyER1Y3cc1wZVoDqZko4aLs0wG5Nv~3556915~3487812; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:20 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:11 GMT",
+          "set-cookie": "_abck=A191401DD319E4AB097C07CEF8CFAC48~-1~YAAQoHIRAqNTFHmiAQAAqVkfqhHisvleLiPaER0vsUSILqCg1Hm0U23zUAKrNG8BARHtruizRYb2bhgyvDRzga0p5rNm+vuObiS86Ax8i3FOXCqdgc/WjN1EufpubpaNszwoteJfzkMWwgdIzODjqUVp5G/iSQI55JiglHAqX8NGUhGD0/cW8HID0HrSDSwX/w014CqYjNnD+Hx9yYbjftHnG4Ac6PbvXnFBOw+qCNVpF8CRme8R+orfccaNg9gT0JkwUCNuQhkZtruxPqLaEGie4Jb+b7UgKG/mDVOh7pRlh3CHIFl3iB+0wGV1aIUw9/V18RFdNtjGcg2kn5sWU1/c2DT4iDEJfUjJLIopqRhL3l251tOYKABDtijLrKVaeSfV5yR4CXSNr1LnmLTbbTLlTfyJq7QUd2jxoJklo8ex+XcdWKsE1eiTrr9WsFgFKXkxC7OTCVxvgMgN~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:11 GMT; Max-Age=31536000; Secure, ak_bmsc=ED90186A1053C5577081FC991BC200A1~000000000000000000000000000000~YAAQoHIRAqRTFHmiAQAAqVkfqgJEJKNt+jGg5zY0R3/WVrvJODb+xPJdUjdZcUo5dZI+m/4XzmJO6ap5uJXXYwOLU+gHvgpIIXJbAt02dixZH/3giFk5Ee2vrEpYM+pAF3vnOtvGBZDNAZpuMMh/ohIQFHDWrzfZyD01NL6y1Dk+RtZy9ZL0aUvGJurQW7GjbHSpo3FdmYMLkgPvMVMv7Wsryrk7VEjCx07iaE8S8nloy0NynscZm6yRTbLBOQ8x/u+2IgBoVBaFFlNlVRCc6CuSWArighFeQtm4DdwjAgC4bMFa25hy+hTguSFisbecXaBD22TZ58AdVO9xjIvTCJ5By9FbnD2tzRExlA4WZCSxxGqoUhadbDWldE2wXAUYuYTBYOeQ/07vsFejDPEU; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:11 GMT; Max-Age=7200; HttpOnly, bm_sz=724FA6DC659B7847401C7AE4B62DDA71~YAAQoHIRAqVTFHmiAQAAqVkfqgIRf6raJEXtlWMDQmk2xEfidrLEBKjo3xfYhiMeiS2ESASs1tClsqn8VAT19HS4JA+S7P6oRFqklrxn4rZ8/NngCgOVCVOfcCXuuCVs5B1F0JtSWuvBJRcXq+i0sAB9ubwdTOiy32mLtytHLhSGEiftgPC7BRG5GkjoW8zKhnog3pGLHrUqsdw50515h+B6TlNh0fZ1nVxqQVvXmUpl9vnpEL4UhQEXWZpl6+MbcjTHjd57j3FbSPPFGOyDGcfpZ4V5/8O/nPbIaTkFvxmOIoHNWhmsB3l9fGnmR+aQSvcTDe6Q4rAPJKhjGIsvWTJ2lMGRxjIfkQjCefYv3RhyZ9mLMoaNFMS5a6ATDR/C4wnhFcLy87Dyf0YfmHy6sg==~4468788~3618628; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:11 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
+          "traceresponse": "00-3e93e12f66b176b505c3d9ac7ef5f929-1955c71a600059ea-00",
           "vary": "Accept-Encoding",
+          "x-cnection": "close",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
+          "x-mc-correlation-id": "fc102702ad875fbfb91ed37f003c7950",
+          "x-vcap-request-id": "a1adaf53-6f60-4441-7d50-325436a6d5ce",
           "x-xss-protection": "1; mode=block"
         },
-        "primary_ip": "23.203.89.45",
+        "primary_ip": "23.9.144.158",
         "status_code": 200,
         "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
       }
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:20.763806Z",
+      "fetched_at_utc": "2026-12-24T22:15:09.912971Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -158,16 +125,17 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:20 GMT",
-          "set-cookie": "_abck=A4EA9595E698589B023C069BDF055FFB~-1~YAAQzAwDF73nLnmiAQAAuiP5pBF+fQVRr0yyEKiTT09exjEpVTeV3aLdQLiOnIhWi0/jtc+p3Q8mcVpeRhQTp4XFx1D0aYixJAbKJBnpDUQo3hpUjI94kVVWdWdQMeWOxLQjCb8hihfgidip8P3vvHja3HferwsLEna9M1xPYsYgTG59kp2MgZgxvlZivgSAUkNOuV49AErZJPV3Duqglq6lloGc0w5f2gaecp82K54VfW1E8l/SOelr3kVq9ldzkvLEkqlhyVY/zUNsmN7TzwmIsF5QT2napmuSBXWS2jIEZV8kU41MbVs9kaaIxtWJKgsPzNb4+fXCw0AhAOV0IHmHfTaXBfJXWErdl0261YWgQlWG5iLWvMVetPtIeXKKCsy1LvX+IuUoa6M8cn7LlYIlo5keWa1TUizxrkvIBvhfoK1bmq+1TAYmd707wuTPr6TcOBCV87muyUXx~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:20 GMT; Max-Age=31536000; Secure, ak_bmsc=4572F41A6E65525F1D4D91BDB950EBE1~000000000000000000000000000000~YAAQzAwDF77nLnmiAQAAuiP5pAIkJtSPxnHcQ/5Tgm0ctEY/XkapAo+jQb4ZTAhmdVrNSpVe1hqrsAg0txRhiz78JONfl7LUomJi+cIdmrkNXvc+eRtDm3BFtKkpxfDcqF+FRdhJsFKgMtxI+GRNT3JpenGY0vHVkEtAAOB6KGDy1FCqXmr1u/I+JJEQx+P0azNUBjl9maww5Ckfx/nOFqhqUmlX7OElBwF/t+nzZnZt4EQmAXEKodZhMDsAywWJ1LLp1HDIN8D0jz1xLIjUQvX8RCv+XT/mrjEyLTb7B5rLGbR1+KjeU0IK4qK6dJBTtkZmdJLpC1EklvCBUCPprMZLXNi2S461q/tlkLqV/kjBmO4u9xjjnNlemiMRCwZmCpyZJsQxzoa67ASoHQzbY8hs; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:20 GMT; Max-Age=7200; HttpOnly, bm_sz=FB9B113E2E430966C1D1233EF5A4A156~YAAQzAwDF7/nLnmiAQAAuiP5pAJaCbDISBRv9dWAnxeJwCSvLtRV7SrTLBl2P2SOiV6s8s9lqrFn8Vsbjs18cETKFd3rYmNC6YtU6/0v3eWuuTJRP2dL4GB/CLpGV+tEGKnmEboZoY6E2hbTKqSxQXgt22FKBI8/4e5cXel5MwjLHGutYVgkVHrv1li+qQtzAh2JvQyEDat2OYTbZeQ2GSC89XaW2MyY8/TI2mGkraJOgYe/Rioj255TYhTtV7VattBfx9y9isw7TxXJDg2mHSkZ4+QeeI2+GXpIsxK7ZkPPg3DKcb9khZlKwMjb2cG+LYZtsjK5udgZXvE1EE0FZf4xCUnvFUJgOJbBHLXFeyTCS8DQUQaee/LyjpAaRIQpXQlQ3aYi0LGvnqRbNMyYaWvJ~3556915~3487812; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:20 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:09 GMT",
+          "set-cookie": "_abck=C502D4F78CF3259C7896ED0FCE15335B~-1~YAAQzAwDF94ob3qiAQAAVVUfqhHBKbPtZ7wSIM4zleURIOwzvzEZ8Gzum8+Pa8TycMNQGEJrfHUA0bJ2byzOS6KS03Pohxf/Jvrcy1W9tdg3X5CGZeYZ+bEPhBnPuse/pSbc/6BrxTc3frgb758NkF78VswKSnwdRKLnIX1dXvSkAF/ixODwq/UsrPrmc8TBKm7s3NqqPymKHQxvlc9khSiQ2FWnutrq67rpiTqLFDU6LZ+vF3q2ZJ+C/XnLuUexhVuaSRhpxiTza2Vv1GnanfPgs42XNLVHfiYVdiZFyVLCptTOkbMt3CSw+yUGL3YLTyw0mqZbV/dlC33hv3yuR28LtkgmfM61xUwUd+jKToNYfMYgBpYeM6JepNnxQ9W6+5+XwUJ0jv104UJ2hIHxtrmE2brr6YKPBWEam7YrLMsrxtjkpJtwzXpJ+0rf3E8tCYBh1Ovh5v5DJJFb~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:09 GMT; Max-Age=31536000; Secure, ak_bmsc=67E2B99F2AC885D39A8015D1D43F3DE4~000000000000000000000000000000~YAAQzAwDF98ob3qiAQAAVVUfqgKTuJwWnFH6ocodI7rblBZiB2rW+25ADPO0NfBwF5CFD8yUjAXOOtdJ2GlN85R3iafIwLiXltyUWsf9N8HCXOXATGoyX2D1D3VQ263zpIWQdgbh2FPOM5Von3C0rTUeJdxSmr1hs9ja6oY7LNx9sU5JC/JV/X/0Id+8ilLIcUOs2/XXwqMzy/AEW3ISJ81VX1QJzpFHIYRfgAgQsHJHHIUl1FgnHdSdEK03TniMouxQyt2zk4SBJxO7YYo355Z26pzB8evtoxmZGtxScFEI2FOAaxKANwnhuYeiUN7lF+HHqQpfSuQj90lWbbVsI7vV3e22Jl4IFAGpmo+NxfaA8wDzke/AGCK5Lxlvm6GdWWwKSbAZMY9d3Ork+o7PHsQ=; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:09 GMT; Max-Age=7200; HttpOnly, bm_sz=BCA62D971CC2E482DEAA0B78EB5ADBE3~YAAQzAwDF+Aob3qiAQAAVVUfqgKM/vezQWqWBpEDHyAxVKrOk3+SSIyvn14RXILeOBJqidua6cFkvKiPCYzlaM76v+hls5Cciem00ebWryAg46CrXYRf7PNbDELPriBzAW9vr5vpvUjoVdbqwX2bURkdOyd2vEA8UdS5wyHgFTB5npExB5u4igq+5yyHfjLUHvHsL0KVJ+rrfWPf+I+qpx7IaTyR2Mij9IQ2b6ZtWvBBi802yGKTGWR+k52VjQf2UDapD6Sefi45Ju6ZO0Y4D6g3b7ybj2JOzrcntMSPtCJrnAiLWXSCgFtWWbhCaJOdzPcdreTsf+qwWYxngriFygtinc3MYCqqWFzjRmoEz3ypUNiAS/BcFLbimtDVxT7SRKe5Q7lUNfG0OzMRQqy+b1g=~3291462~4474165; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:09 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
+          "traceresponse": "00-3e93e12f66b176b505c3d9ac7ef5f929-1955c71a600059ea-00",
           "vary": "Accept-Encoding",
+          "x-cnection": "close",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
+          "x-mc-correlation-id": "fc102702ad875fbfb91ed37f003c7950",
+          "x-vcap-request-id": "a1adaf53-6f60-4441-7d50-325436a6d5ce",
           "x-xss-protection": "1; mode=block"
         },
         "primary_ip": "104.81.165.82",
@@ -177,7 +145,7 @@
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:21.240294Z",
+      "fetched_at_utc": "2026-12-24T22:15:29.796029Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -193,51 +161,16 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:21 GMT",
-          "set-cookie": "_abck=025CC00162CD6F2DF74C573DB9C8996C~-1~YAAQMVHbF2uN0pyiAQAAjSX5pBGQ9M2i6J734FfoU89X6GqYXJkT7FBNq/+QRZYtBeT9MAScagF30w0W24G7POePSmYRzSHBZetXYjMP1QtetmOficMWbuifANVdg0QBzxWr2HCG+rwa1k3BNK/G3CB1fsw7j0Yza9ySM1ISomwf9Eys1YZPK+cNNDEErBHqpffq8wxpsZQQAIP1YepOBU7khwvmpYH0cFi2FXvvCFKpUG7XYRmOL5VC/Lbp4k7G5NNHiOCX/5dD2h09VVsMSId8I0y804u4u406YEHvoNSCbL5WJ+JzNYmo63WcCmRdIX7BH8QTHTHUDloaVil1a3tvZyf4rsHzRgYLuwcuDAtrXhUF78DPyFerdoaVPwCGqZfsYbXiKHS2xf0XjDVtlJEwCEOxfL7DTg7l4mDLDdCv4e8MNK8q7GLnVt+/UV/ZRwMnvkxBATGFvMlw~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:21 GMT; Max-Age=31536000; Secure, ak_bmsc=ADE481791BE188C31B2F6D51299DFF97~000000000000000000000000000000~YAAQMVHbF2yN0pyiAQAAjSX5pALin+5Dh/HmLge4OAZx8HyWAt+xqebGoL2bcy1VRntXh4nqJpBtj5HPIEiRh4zutWOCkvCioMh8qdM2uJxJ4djWGJyjFMK0SWn22aB0Kkwob8jcESjOQOVYp0/pu2j9CnQxAMxduEJEDfpyLk25QAtfgTHEmeZeS+BN3cxMkgEcCbMP+8LDzCZZNYEGQ3jtE9MRO5YNjYog2nR3fvkamEwooVDcNBqU9gIX669X+STN7HgNiaSnRVmbAyllOwWRO8rG7JKFPvVNbVtmsnlmAuMNoSoE1yFkmGb6O9TxUSVuGwXwHHxE5/YpEWRLVaH2wP7lDk3BUi5WlQvMrBND8UELI6bUBXBluLvJfddOe0Us6NqTJFiqTR5DYYw=; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:21 GMT; Max-Age=7200; HttpOnly, bm_sz=F7460371802F6EC50619543E2D012AE2~YAAQMVHbF22N0pyiAQAAjSX5pAI0apeRxi9tD+A4l2tTll/A7z4PXIbV1UDq7NtM3JwoVSfg+b2zZI5nJM6/HgGcMbWPmxyXSejEpqiH3FyUexlX7OIZSLHZLJzqE/yR6HcxUrR/ui3OhpnAuqwo2/+cgGl8LEIFfkBI/omJX9Mol4pI5WC4SwV0YPVkOYV+dRlwGwF2Ash9zU60DkHLZR5VzPiOh8OYIInayd1UnL2jJvz+d7ru8bYcbkTPhkq3IpXFUSzudppfQsGUGP7lr/fiAi9U88C4n4qrWoJuSNx7PwHXN7nVFECGWv0uRTvA9KZ6CH3JHCaUeDUSWp4Z5snpTwnxw3rlNmHh6rS6V8DJjoSjTiFl89/z0ZiJOJ5HJOBkkVcqzfzeD5yDnrqCcQ==~4338487~3748930; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:21 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:29 GMT",
+          "set-cookie": "_abck=A8EDDE25F097EF140533AEF597C51B22~-1~YAAQZGw4F+QGp6iiAQAA8qIfqhH3ZJXUa4d+Jt5zZAsGQOeE/SM6mX4uX+ZOsm7Ul1QNA+NLfkCgF8CkJ9SjHfgbTLRSh8I+t92cNqoq5o46rtLSr4t/CPGQbPHceYwENkxjqIDEgsY/Q7tKfdubcWJ95Vw5NFVwt5VSc6WgGV5XlzM3nTnqi+UE/thdGKi69FqcsgrTUuBD93ym8yimID1mx2kk4/i9fM29EcKOh3nRqsQXPTLowKtcs14tsiVwVh3Xv0m3fbGoEdHs6ClEUDD0En0m+Uc3tJ8ehRKKsVRiaXgBvi0CMAtwRH6GNlE3f3oZN6lDwHKbyx22FzIuUhYMf+HQf5WxqvumUuIoUBLY9b3kLOJe2IRDQ9bNZpunobm3HeTAOnYrJCvA8tW3uEw+ZQPKg5/TaSO4pumGsTqh/kpw1ApjMEABQmOEDoiY1Uefh82E7Cfr6+AW~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:29 GMT; Max-Age=31536000; Secure, ak_bmsc=23AC35B26653C38EBE6E4FD61377ACE4~000000000000000000000000000000~YAAQZGw4F+UGp6iiAQAA8qIfqgLSMhgF5ucFbbyX+Cw9kpYVQvRLWC7EsmAvEtA0ms4tWcbJyDm3Bvul5DdQ9AcuivXHoeKxdbmGdA1KvGBVdCS8bf0gkAnd1CrL09Gjm6Kugw7VwgquOZGXFGw1YPR4rBL0L85B4h5fR5hwvCKSdRMvctis4GkwSpCDe9TMMQrhmEpPsAmoocGMGGN0r2Zj3K2vHTbYuPzyBojpU95gyqniYnRiIFmfxWIhHrMZ6Zbay9vnjpsOt5RaQftfoZd/XAHj78yySMmzqJyhz8Ap+FyioukKeCurohGlH4eLjfQ2J1fYzRzDheieQlW4f3mNPojwEEDfVWxuFhsw3IBK5uvjBKDPFkrn/fnx9l8DjSwe0dVRZTOejrEbOxox; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:29 GMT; Max-Age=7200; HttpOnly, bm_sz=9D67D0919174AEBDBE32DD1929ECFD1A~YAAQZGw4F+YGp6iiAQAA8qIfqgILkt6HenNjOLSa8+6V2IWEvSC5E8t4/eyAs4M2UBU3DfAouDef65EB5eaLvQTZ9Va2BP+++20jFKjf0Ptj1VF5y6E92auJGevgBcul1zqN6U5WItdZH1idWDXPMb5z5hk4bv2Lfg4Qhf7lXs9TA+qI4UAPkMLBUqCEadk+elm2Tt1pwAQ9NAte2XLcC4HEp5zJKpUG64W9qCGqJgcSmij6NFDYf00fxeQI4irdNmRHcpJcfuDOaxNt+hD6F4kRh226cWPzWf90gGg25LBMmlljs+2czyENqZXbT3NxA9M8DUHN0J/fuyHy3LXTN/c3MXS0odn6/wP/ViZIADkDkFEAzQn7Ib/jJa08I7o3BrKKU98ig0D/uE9f0ry7xdM=~4340033~4273477; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:29 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
+          "traceresponse": "00-f14cac250ff35694c31eb39f17e3f7fb-a71e84a30fc4a873-00",
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
-          "x-xss-protection": "1; mode=block"
-        },
-        "primary_ip": "23.203.89.45",
-        "status_code": 200,
-        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
-      }
-    },
-    {
-      "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:36.879456Z",
-      "request": {
-        "headers": {
-          "Accept": "application/json, text/plain, */*",
-          "Referer": "https://www.mastercard.com/in/en/personal/get-support/currency-exchange-rate-converter.html"
-        },
-        "method": "GET",
-        "params": {},
-        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
-      },
-      "response": {
-        "body_text": "{\"data\":{\"currencies\":[{\"alphaCd\":\"AFN\",\"currNam\":\"AFGHANISTAN AFGHANI\"},{\"alphaCd\":\"ALL\",\"currNam\":\"ALBANIAN LEK\"},{\"alphaCd\":\"DZD\",\"currNam\":\"ALGERIAN DINAR\"},{\"alphaCd\":\"AOA\",\"currNam\":\"ANGOLAN KWANZA\"},{\"alphaCd\":\"ARS\",\"currNam\":\"ARGENTINE PESO\"},{\"alphaCd\":\"AMD\",\"currNam\":\"ARMENIAN DRAM\"},{\"alphaCd\":\"AWG\",\"currNam\":\"ARUBAN GUILDER\"},{\"alphaCd\":\"AUD\",\"currNam\":\"AUSTRALIAN DOLLAR\"},{\"alphaCd\":\"AZN\",\"currNam\":\"AZERBAIJAN MANAT\"},{\"alphaCd\":\"BSD\",\"currNam\":\"BAHAMIAN DOLLAR\"},{\"alphaCd\":\"BHD\",\"currNam\":\"BAHRAIN DINAR\"},{\"alphaCd\":\"BDT\",\"currNam\":\"BANGLADESH TAKA\"},{\"alphaCd\":\"BBD\",\"currNam\":\"BARBADOS DOLLAR\"},{\"alphaCd\":\"BYN\",\"currNam\":\"BELARUSSIAN RUBLE\"},{\"alphaCd\":\"BZD\",\"currNam\":\"BELIZE DOLLAR \"},{\"alphaCd\":\"BMD\",\"currNam\":\"BERMUDAN DOLLAR\"},{\"alphaCd\":\"BTN\",\"currNam\":\"BHUTANESE NGULTRUM  \"},{\"alphaCd\":\"BOB\",\"currNam\":\"BOLIVIAN BOLIVIANO\"},{\"alphaCd\":\"BAM\",\"currNam\":\"BOSNIAN CONVERTIBLE MARK\"},{\"alphaCd\":\"BWP\",\"currNam\":\"BOTSWANA PULA\"},{\"alphaCd\":\"BRL\",\"currNam\":\"BRAZILIAN REAL\"},{\"alphaCd\":\"BND\",\"currNam\":\"BRUNEI DOLLAR\"},{\"alphaCd\":\"BIF\",\"currNam\":\"BURUNDI FRANC\"},{\"alphaCd\":\"KHR\",\"currNam\":\"CAMBODIAN RIEL\"},{\"alphaCd\":\"CAD\",\"currNam\":\"CANADIAN DOLLAR\"},{\"alphaCd\":\"CVE\",\"currNam\":\"CAPE VERDE ESCUDO\"},{\"alphaCd\":\"XCG\",\"currNam\":\"CARIBBEAN GUILDER\"},{\"alphaCd\":\"KYD\",\"currNam\":\"CAYMAN ISLAND DOLLAR   \"},{\"alphaCd\":\"XOF\",\"currNam\":\"CFA FRANC BCEAO\"},{\"alphaCd\":\"XAF\",\"currNam\":\"CFA FRANC BEAC\"},{\"alphaCd\":\"XPF\",\"currNam\":\"CFP FRANC\"},{\"alphaCd\":\"CLP\",\"currNam\":\"CHILEAN PESO\"},{\"alphaCd\":\"CNY\",\"currNam\":\"CHINA YUAN RENMINBI\"},{\"alphaCd\":\"COP\",\"currNam\":\"COLOMBIAN PESO\"},{\"alphaCd\":\"KMF\",\"currNam\":\"COMOROS FRANC\"},{\"alphaCd\":\"CDF\",\"currNam\":\"CONGOLESE FRANC\"},{\"alphaCd\":\"CRC\",\"currNam\":\"COSTA RICA COLON\"},{\"alphaCd\":\"CUP\",\"currNam\":\"CUBAN PESO\"},{\"alphaCd\":\"CZK\",\"currNam\":\"CZECH KORUNA\"},{\"alphaCd\":\"DKK\",\"currNam\":\"DANISH KRONE\"},{\"alphaCd\":\"DJF\",\"currNam\":\"DJIBOUTI FRANC\"},{\"alphaCd\":\"DOP\",\"currNam\":\"DOMINICAN PESO\"},{\"alphaCd\":\"XCD\",\"currNam\":\"EAST CARIBBEAN DOLLAR\"},{\"alphaCd\":\"EGP\",\"currNam\":\"EGYPTIAN POUND\"},{\"alphaCd\":\"SVC\",\"currNam\":\"EL SALVADOR COLON   \"},{\"alphaCd\":\"ETB\",\"currNam\":\"ETHIOPIA BIRR\"},{\"alphaCd\":\"EUR\",\"currNam\":\"EURO\"},{\"alphaCd\":\"FKP\",\"currNam\":\"FALKLAND ISLAND POUND\"},{\"alphaCd\":\"FJD\",\"currNam\":\"FIJI DOLLAR\"},{\"alphaCd\":\"GMD\",\"currNam\":\"GAMBIA DALASI\"},{\"alphaCd\":\"GEL\",\"currNam\":\"GEORGIAN LARI\"},{\"alphaCd\":\"GHS\",\"currNam\":\"GHANAIAN CEDI\"},{\"alphaCd\":\"GIP\",\"currNam\":\"GIBRALTAR POUND    \"},{\"alphaCd\":\"GBP\",\"currNam\":\"GREAT BRITISH POUND\"},{\"alphaCd\":\"GTQ\",\"currNam\":\"GUATEMALA QUETZAL   \"},{\"alphaCd\":\"GNF\",\"currNam\":\"GUINEA FRANC\"},{\"alphaCd\":\"GYD\",\"currNam\":\"GUYANA DOLLAR\"},{\"alphaCd\":\"HTG\",\"currNam\":\"HAITI GOURDE\"},{\"alphaCd\":\"HNL\",\"currNam\":\"HONDURAS LEMPIRA\"},{\"alphaCd\":\"HKD\",\"currNam\":\"HONG KONG DOLLAR\"},{\"alphaCd\":\"HUF\",\"currNam\":\"HUNGARIAN FORINT\"},{\"alphaCd\":\"ISK\",\"currNam\":\"ICELANDIC KRONA\"},{\"alphaCd\":\"INR\",\"currNam\":\"INDIAN RUPEE\"},{\"alphaCd\":\"IDR\",\"currNam\":\"INDONESIAN RUPIAH\"},{\"alphaCd\":\"IQD\",\"currNam\":\"IRAQ DINAR\"},{\"alphaCd\":\"ILS\",\"currNam\":\"ISRAELI SHEQEL\"},{\"alphaCd\":\"JMD\",\"currNam\":\"JAMAICAN DOLLAR\"},{\"alphaCd\":\"JPY\",\"currNam\":\"JAPANESE YEN\"},{\"alphaCd\":\"JOD\",\"currNam\":\"JORDAN DINAR\"},{\"alphaCd\":\"KZT\",\"currNam\":\"KAZAKHSTAN TENGE    \"},{\"alphaCd\":\"KES\",\"currNam\":\"KENYAN SHILLING\"},{\"alphaCd\":\"KWD\",\"currNam\":\"KUWAITI DINAR      \"},{\"alphaCd\":\"KGS\",\"currNam\":\"KYRGYZSTAN SOM      \"},{\"alphaCd\":\"LAK\",\"currNam\":\"LAOTIAN KIP\"},{\"alphaCd\":\"LBP\",\"currNam\":\"LEBANESE POUND     \"},{\"alphaCd\":\"LSL\",\"currNam\":\"LESOTHO LOTI        \"},{\"alphaCd\":\"LRD\",\"currNam\":\"LIBERIAN DOLLAR\"},{\"alphaCd\":\"LYD\",\"currNam\":\"LIBYA DINAR\"},{\"alphaCd\":\"MOP\",\"currNam\":\"MACAU PATACA \"},{\"alphaCd\":\"MKD\",\"currNam\":\"MACEDONIA DENAR\"},{\"alphaCd\":\"MGA\",\"currNam\":\"MALAGASCY ARIARY\"},{\"alphaCd\":\"MWK\",\"currNam\":\"MALAWI KWACHA       \"},{\"alphaCd\":\"MYR\",\"currNam\":\"MALAYSIAN RINGGIT\"},{\"alphaCd\":\"MVR\",\"currNam\":\"MALDIVE RUFIYAA\"},{\"alphaCd\":\"MRU\",\"currNam\":\"MAURITANIA OUGUIYA NEW\"},{\"alphaCd\":\"MUR\",\"currNam\":\"MAURITIAN RUPEE\"},{\"alphaCd\":\"MXN\",\"currNam\":\"MEXICAN PESO\"},{\"alphaCd\":\"MDL\",\"currNam\":\"MOLDOVA LEU        \"},{\"alphaCd\":\"MNT\",\"currNam\":\"MONGOLIA TUGRIK    \"},{\"alphaCd\":\"MAD\",\"currNam\":\"MOROCCAN DIRHAM\"},{\"alphaCd\":\"MZN\",\"currNam\":\"MOZAMBIQUE METICAL\"},{\"alphaCd\":\"MMK\",\"currNam\":\"MYANMAR KYAT    \"},{\"alphaCd\":\"NAD\",\"currNam\":\"NAMIBIA DOLLAR\"},{\"alphaCd\":\"NPR\",\"currNam\":\"NEPALESE RUPEE  \"},{\"alphaCd\":\"NZD\",\"currNam\":\"NEW ZEALAND DOLLAR\"},{\"alphaCd\":\"NIO\",\"currNam\":\"NICARAGUA CORDOBA ORO\"},{\"alphaCd\":\"NGN\",\"currNam\":\"NIGERIAN NAIRA     \"},{\"alphaCd\":\"NOK\",\"currNam\":\"NORWEGIAN KRONE\"},{\"alphaCd\":\"OMR\",\"currNam\":\"OMAN RIAL\"},{\"alphaCd\":\"PKR\",\"currNam\":\"PAKISTANI RUPEE\"},{\"alphaCd\":\"PAB\",\"currNam\":\"PANAMA BALBOA\"},{\"alphaCd\":\"PGK\",\"currNam\":\"PAPUA NEW GUINEA KINA\"},{\"alphaCd\":\"PYG\",\"currNam\":\"PARAGUAY GUARANI\"},{\"alphaCd\":\"PEN\",\"currNam\":\"PERU NUEVO SOL     \"},{\"alphaCd\":\"PHP\",\"currNam\":\"PHILIPPINE PESO\"},{\"alphaCd\":\"PLN\",\"currNam\":\"POLISH ZLOTY\"},{\"alphaCd\":\"QAR\",\"currNam\":\"QATAR RIAL\"},{\"alphaCd\":\"RON\",\"currNam\":\"ROMANIAN LEU\"},{\"alphaCd\":\"RUB\",\"currNam\":\"RUSSIAN RUBLE\"},{\"alphaCd\":\"RWF\",\"currNam\":\"RWANDA FRANC\"},{\"alphaCd\":\"SHP\",\"currNam\":\"SAINT HELENA POUND\"},{\"alphaCd\":\"WST\",\"currNam\":\"SAMOA TALA    \"},{\"alphaCd\":\"STN\",\"currNam\":\"SAO TOME ANDPRINCIPE DOBRA NEW\"},{\"alphaCd\":\"SAR\",\"currNam\":\"SAUDI ARABIA RIYAL\"},{\"alphaCd\":\"RSD\",\"currNam\":\"SERBIAN DINAR\"},{\"alphaCd\":\"SCR\",\"currNam\":\"SEYCHELLES RUPEE\"},{\"alphaCd\":\"SLE\",\"currNam\":\"SIERRA LEONE SLE\"},{\"alphaCd\":\"SGD\",\"currNam\":\"SINGAPORE DOLLAR\"},{\"alphaCd\":\"SBD\",\"currNam\":\"SOLOMON ISLAND DOLLAR \"},{\"alphaCd\":\"SOS\",\"currNam\":\"SOMALI SHILLING\"},{\"alphaCd\":\"ZAR\",\"currNam\":\"SOUTH AFRICAN RAND\"},{\"alphaCd\":\"KRW\",\"currNam\":\"SOUTH KOREAN WON\"},{\"alphaCd\":\"SSP\",\"currNam\":\"SOUTH SUDAN POUND   \"},{\"alphaCd\":\"LKR\",\"currNam\":\"SRI LANKAN RUPEE\"},{\"alphaCd\":\"SDG\",\"currNam\":\"SUDANESE POUND\"},{\"alphaCd\":\"SRD\",\"currNam\":\"SURINAME DOLLAR     \"},{\"alphaCd\":\"SZL\",\"currNam\":\"SWAZILAND LILANGENI \"},{\"alphaCd\":\"SEK\",\"currNam\":\"SWEDISH KRONA\"},{\"alphaCd\":\"CHF\",\"currNam\":\"SWISS FRANC\"},{\"alphaCd\":\"TWD\",\"currNam\":\"TAIWAN DOLLAR\"},{\"alphaCd\":\"TJS\",\"currNam\":\"TAJIKISTAN SOMONI   \"},{\"alphaCd\":\"TZS\",\"currNam\":\"TANZANIAN SHILLING  \"},{\"alphaCd\":\"THB\",\"currNam\":\"THAI BAHT\"},{\"alphaCd\":\"TOP\",\"currNam\":\"TONGA PAANGA\"},{\"alphaCd\":\"TTD\",\"currNam\":\"TRINIDAD AND TOGABO DOLLAR\"},{\"alphaCd\":\"TND\",\"currNam\":\"TUNISIAN DINAR\"},{\"alphaCd\":\"TRY\",\"currNam\":\"TURKISH LIRA\"},{\"alphaCd\":\"TMT\",\"currNam\":\"TURKMENISTAN MANAT  \"},{\"alphaCd\":\"UGX\",\"currNam\":\"UGANDA SHILLING\"},{\"alphaCd\":\"UAH\",\"currNam\":\"UKRAINIAN HRYVNIA\"},{\"alphaCd\":\"AED\",\"currNam\":\"UNITED ARAB EMIRATES DIRHAM\"},{\"alphaCd\":\"USD\",\"currNam\":\"UNITED STATES DOLLAR\"},{\"alphaCd\":\"UYU\",\"currNam\":\"URUGUAY PESO\"},{\"alphaCd\":\"UZS\",\"currNam\":\"UZBEKISTAN SUM      \"},{\"alphaCd\":\"VUV\",\"currNam\":\"VANUATU VATU        \"},{\"alphaCd\":\"VES\",\"currNam\":\"VENEZUELAN BOLIVAR SOBERANO   \"},{\"alphaCd\":\"VND\",\"currNam\":\"VIETNAM DONG\"},{\"alphaCd\":\"YER\",\"currNam\":\"YEMEN RIAL\"},{\"alphaCd\":\"ZMW\",\"currNam\":\"ZAMBIA KWACHA\"},{\"alphaCd\":\"ZWG\",\"currNam\":\"ZIMBABWE GOLD\"}]}}",
-        "headers": {
-          "content-encoding": "gzip",
-          "content-length": "1886",
-          "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:36 GMT",
-          "set-cookie": "_abck=B9808E12C6A75F2C336BE87187443DD0~-1~YAAQZGw4FwBYC6OiAQAAoWL5pBF24q1TVdWjz1OYvirQRQatI9Vt3hBUsszF0E0ObRhpOwPjNvN0HDo5W5BBNpC4NU9VIv3at/qLzT7VEZ2+5erwafq2YViYlhbc1HVAhBwtLNjwpmAJ+/N/5tvNzxmcCOaNFnMgHTJQoVZqYbglY6aknWKn76hI/iIOWW1dj/miFGOy07mPLHWE6+zVkib+W0fQpDDxQBUTgG2PRnm/FHz5f+Uin5ylNkBWBmt6yT+KXGJfnwjqAg28jYwKIDDNrPwac11Pone+RSnGp6vSCczuUjwSYpnt35hg7a5cw6LHVJDnA2Hd8zD9PhqxaGcRZaBTnyZw4g+K4NUsW93xEn6FmltwF/vZlffAdmAVFJIqRD2mOXYklX89CFf4s+CVpmdZ7OOdwaWhyYwMMrtBopxm/ucSC2u91w4sUQIwB6SFv1ernslx2QVA~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:36 GMT; Max-Age=31536000; Secure, ak_bmsc=D6DAE3F4820CB45C6540065F835431B8~000000000000000000000000000000~YAAQZGw4FwFYC6OiAQAAoWL5pAKc515A/NdnTIaFP126tcU9O+9PyavTygaTGc4z7ebkkuzpfok8cFBbeZKIorh/vRSJyiJI6qJqxaxSyWrdfs8th3GMeM/BHTTGiBbux/sM28jGW57U3qPUzfloM4Z0KIGZN0/w/imTTP1YcS3rIqTEzdzffx7O5xtNIOcVgs5RFvt0Ci541d3hLAaPqjokHbcrNlGZ1e5HO/4QbGYB+QugPZw8fHQ3c6Qit0f0XhY67iXP7vQIAIidItE1MZ8bntmA+P7E0xHZzT8KNKVaDtsnYqkGNmweSukNfQTKdktP680CeepEgBrQluDvfJirNTnURiVu/46QenSFmAl/luYVjgFri2A70rTnGlJcakUnKL1mNrB5hMarvms+; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:36 GMT; Max-Age=7200; HttpOnly, bm_sz=E4A69760183D9271811E637A58516CB1~YAAQZGw4FwJYC6OiAQAAoWL5pAKveVS1Yx0nWZm9J6p2yN4K6GuLfTs2uHcc9epVEGZdYs4YBAeDNVZeyHkSOjW9vHVOz5flCoiJTxHUZS2CX+WZBZVEwNLwfaY3jC6TM4sy6GOi/sg8JZFRvULuYQKZN9vTONz+1WHAfPTf5A7wYyhbyjfGKien3x4ENMWr8tRo20T1c39jaD/TdM+OSMQRZ+sEh5V4zSL//xpCGGKFDEzB44h4yxJytuFWTCUNE2wDmEALberBoAvjaidE2AzNDBbf8WDTQRfL4eLMgOv/rcQktWfb9qC6XT1bO4dj4KjwA2gt8uVC2lmuBq7Vh0Eos9a+iAzV8CfhoWeUTC3ehFyjcPAJo+EIaSdIh1DTcVvhehGL+jRENIEOvGOhMpg=~3622448~3354930; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:36 GMT; Max-Age=14400",
-          "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-0cc1093899c54ab551b641a12f0cb402-37c4759aeb61831b-01",
-          "vary": "Accept-Encoding",
-          "x-content-type-options": "nosniff",
-          "x-dt-tracestate": "5c24aa51-2c374e65@dt",
-          "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "f9439cda0f069981894503507f60d76a",
-          "x-vcap-request-id": "bcdba6b2-c395-4cb2-41a1-165c9cdae818",
+          "x-mc-correlation-id": "d8f8c8a9a0282df5dd2e6c640d911ec6",
+          "x-vcap-request-id": "ad26e3ff-196e-4f9d-40d1-5d51e9808044",
           "x-xss-protection": "1; mode=block"
         },
         "primary_ip": "184.24.32.143",
@@ -247,7 +180,7 @@
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:21.004922Z",
+      "fetched_at_utc": "2026-12-24T22:15:12.850093Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -263,16 +196,87 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:21 GMT",
-          "set-cookie": "_abck=770FB140D3767E103C83D5F1189AD3F4~-1~YAAQzAwDFwHoLnmiAQAAqST5pBH8IjbnN4Piv+iGo44e94bJkG3TYf6qSqyj87HeCG8g0OQ2jiBWvCdjky2QXrDFtalxe7cvl0nilat1p816925L1VzavesJzSuhebmddVbys+lZWsduRrgik03ozEYPCpe7uVYrgJhikmnVXGBAUQJWoAQLoaif23tbcX5yt7S3ZZUphEiXMImJYb8dxwsmAaQ2+4RHCZz95U13zt/qR48oIQJz7LUe96LGbIJcq6M20d3SNuJ9mAAHLQZ9sYH3Qy8PVJZS+wLMDFdUpQLw8hgE5KgH3Acwx+H80R5UOCWD0rJnvouzwJ0hlTptV+wk3935ZGjx/99TBBYvY8fLvch3rvEuZYKX3gUmEJ51SiJTjeQxxk8r/crK5dY+O8NLFh8u3BXfOn2IvJL866ideIVxxa0Mfan8LZ0z5odLG6DbZzxDv2THbbKR~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:21 GMT; Max-Age=31536000; Secure, ak_bmsc=266D51D9362DEA73A9C8D8DBD3131AEF~000000000000000000000000000000~YAAQzAwDFwLoLnmiAQAAqST5pAJDaKGr8V1KapVNdKFi5liO6PzPDthh4IXEsZeBkMoOZNFj9dQsm0hCg0OWSPmIVDNtmGQSgscjvs7uEvcQG4DT/urfH9qsf1KM2q9mluEHNHnOMZvVh3dM7FEtxF0eFuCSjBImoVPEmE6DS4ctPpmwkL26aoOIYkXjrEoPMjmplqzUNZJ7GmoXz9ZDOEawWZNO8rGFhvPR1zMsWTfdEiplY/rBEuq/FYgQFrwor7GQCu8lAcyRrx1IdjqfAitQuTX80DD2Mu+jjgQ+0uF62tzgl1etxKML5PZk3FIb1tHVXzhhu4bAlkOrXZgBQfPkrKPQ39kAhAggoIJDwNnRXBlil1tOhgnKuEDyNmCoQ3aTr0n973Qfdyi4ZjGj; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:20 GMT; Max-Age=7199; HttpOnly, bm_sz=2C769D3A04C612E6A7867EBD574C5CF2~YAAQzAwDFwPoLnmiAQAAqST5pAI5qeysnOnJPEeq0NYVmaSwnrSN/DU5ed8dGjTcgSQyNPPMJnzDxIeWs8tw93cuLCYMIxUXacji++iijD/Pn8v17NbPQsGfT+Cxtqs+ELYvtVT/HS/jZuQvY98IxRyE9+cgPXRrQ5/kE67BenQPlBqizQpSHjr+d1AnExZ0fco7PiDfT87WkY4Oye/A3eBEp0Hw6Rdmsbpms/ffnLalARgAK9uCSJbiGV/vBWjsIlX40LI2MsF1qsa4dmV0jrVEucjsKkDK4hAJEji6j2gTOdmo1kEyLFedsb4MnYvfpyh7Oa7x4Dq51Op2eau5PzEYSogIUfQNsrMzayuLGthhzYO3UvkGwe1FiPMMLruKvmBOXiejQE68HIqpM3KOSv4=~3556915~3487812; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:20 GMT; Max-Age=14399",
+          "date": "Thu, 24 Dec 2026 22:15:12 GMT",
+          "set-cookie": "_abck=7B705088629242786E4CEB52D80A084D~-1~YAAQb1XIF+0gXWiiAQAAw2AfqhEn5Jv6/zNNSP1m1jGFSyNB1Ynf5UXkWhsu322ma1dICZItkzsMKYYtTzyEAJrbdh9pCaRZr+dUUs/TCS5Pt1GtkxD9tNEg2s1YzIQpG6xVlRMIj6poPHxMZ90lJ4v4xvI0rFNG9kxeJd+LmU3F/4nvld7WPQOyNoARDzo8ETaCSoKnX9JZUUh0P9JtIw+azjr7+9DyQ3/B4UyJGeZjHAqPMNzr1FlAgsjGa/L4cU8039K8wH1GNACnKLzp6Wv+mxgYN60fO+xVsYO6cKKvjvzwU5ulYmfOzNJ14zui5kXs7y7F+1OCAMlZOG10ckUHMmTJlGKezXCcyogYxJ0i941//EZc6quHr9W6Wty7+HkTDhqlcmaZIL0Hs6CPz1F6Vkk/V2klQ2ncfvbJ73dMe1iDrMsUonb3zy0rlActE8ZIonA0Ef5n04Br~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:12 GMT; Max-Age=31536000; Secure, ak_bmsc=8988EE7407582EB2DA644DDE54B9085C~000000000000000000000000000000~YAAQb1XIF+4gXWiiAQAAw2AfqgJ8e3TDMPX+bpnmZlNRm6EpY2ZRJthuK730q89d8GQeMRzHSljtQc8QwncYWF6RRBHXaBr30Q8YMzvE5ul7lr9Hkupju+SXORwIE92j7wiTWNIJLOmCOXL9TpRkF7csEuxxv7x1+15CVHGrvC46gvWHV8061KCIWdbciNfJStMNDfjPUFNN3g5Qu65ivxxt3ACUFE4HiJKMvYzdLKdyjCHGWIi1peNPMKxAMx7kbGJKcanOeXLkRymeZm9zauvEDH4WjH1wNwck9DLhKS9UDVIfAjBZtM6OvoGgvNRLPLOoDnEuKYPhcoJpj8S2ameq0FYeWAvNNiwXEP+lD/8VMO5UauFDHs6/Ni6I2wueZ9gLrb2P8NqhgGifW3zy2FY=; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:12 GMT; Max-Age=7200; HttpOnly, bm_sz=BA802429850DAA440F4607786E549AE6~YAAQb1XIF+8gXWiiAQAAw2AfqgI1fx8JjAiwzxsPXZQcDbI1AiG6R3NIyNYeCaoqxLiXBAfOyyJg5iW4iIQZPuUnu6A+zbynsZqCwoKL1tTMx/FcrZkSHKJek14PH7pWJKeHARWrDoc7eo8dE0DWUQehnT3ZNeuI4ratEAQFfGPO5+25MwKPfNpOyWVmBnyOgpfhJrZv6B+5VPU3KzRyXuud4vRFzBw8ayuKFX6L+0Y5VK/seccx/Wu5WlY0btiK3MByd8wCzqg1KR57MNbgGlsxG+5CCIvR+qSMIgp01m7okF0T/Y+goL+R/eAkaj8A9VedgmtK738U4gZOoXCMMKBgAVDVMSwb/T6Em7ClxRZm46d8W0+oDm6q1EMvu4EzZm7qwSFrLliLYYMV8k0PXN1CjA==~3684407~4408115; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:12 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
+          "traceresponse": "00-29358cbe4155da961c92219c08467702-2f483dea3b643b74-00",
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
+          "x-mc-correlation-id": "e34c1a77a9c81998a77288ab439ec342",
+          "x-vcap-request-id": "f9d8285d-902d-4bbc-63d8-38dc6bc78757",
+          "x-xss-protection": "1; mode=block"
+        },
+        "primary_ip": "23.198.79.154",
+        "status_code": 200,
+        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
+      }
+    },
+    {
+      "attempt": 1,
+      "fetched_at_utc": "2026-12-24T22:15:12.991575Z",
+      "request": {
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "Referer": "https://www.mastercard.com/in/en/personal/get-support/currency-exchange-rate-converter.html"
+        },
+        "method": "GET",
+        "params": {},
+        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
+      },
+      "response": {
+        "body_text": "{\"data\":{\"currencies\":[{\"alphaCd\":\"AFN\",\"currNam\":\"AFGHANISTAN AFGHANI\"},{\"alphaCd\":\"ALL\",\"currNam\":\"ALBANIAN LEK\"},{\"alphaCd\":\"DZD\",\"currNam\":\"ALGERIAN DINAR\"},{\"alphaCd\":\"AOA\",\"currNam\":\"ANGOLAN KWANZA\"},{\"alphaCd\":\"ARS\",\"currNam\":\"ARGENTINE PESO\"},{\"alphaCd\":\"AMD\",\"currNam\":\"ARMENIAN DRAM\"},{\"alphaCd\":\"AWG\",\"currNam\":\"ARUBAN GUILDER\"},{\"alphaCd\":\"AUD\",\"currNam\":\"AUSTRALIAN DOLLAR\"},{\"alphaCd\":\"AZN\",\"currNam\":\"AZERBAIJAN MANAT\"},{\"alphaCd\":\"BSD\",\"currNam\":\"BAHAMIAN DOLLAR\"},{\"alphaCd\":\"BHD\",\"currNam\":\"BAHRAIN DINAR\"},{\"alphaCd\":\"BDT\",\"currNam\":\"BANGLADESH TAKA\"},{\"alphaCd\":\"BBD\",\"currNam\":\"BARBADOS DOLLAR\"},{\"alphaCd\":\"BYN\",\"currNam\":\"BELARUSSIAN RUBLE\"},{\"alphaCd\":\"BZD\",\"currNam\":\"BELIZE DOLLAR \"},{\"alphaCd\":\"BMD\",\"currNam\":\"BERMUDAN DOLLAR\"},{\"alphaCd\":\"BTN\",\"currNam\":\"BHUTANESE NGULTRUM  \"},{\"alphaCd\":\"BOB\",\"currNam\":\"BOLIVIAN BOLIVIANO\"},{\"alphaCd\":\"BAM\",\"currNam\":\"BOSNIAN CONVERTIBLE MARK\"},{\"alphaCd\":\"BWP\",\"currNam\":\"BOTSWANA PULA\"},{\"alphaCd\":\"BRL\",\"currNam\":\"BRAZILIAN REAL\"},{\"alphaCd\":\"BND\",\"currNam\":\"BRUNEI DOLLAR\"},{\"alphaCd\":\"BIF\",\"currNam\":\"BURUNDI FRANC\"},{\"alphaCd\":\"KHR\",\"currNam\":\"CAMBODIAN RIEL\"},{\"alphaCd\":\"CAD\",\"currNam\":\"CANADIAN DOLLAR\"},{\"alphaCd\":\"CVE\",\"currNam\":\"CAPE VERDE ESCUDO\"},{\"alphaCd\":\"XCG\",\"currNam\":\"CARIBBEAN GUILDER\"},{\"alphaCd\":\"KYD\",\"currNam\":\"CAYMAN ISLAND DOLLAR   \"},{\"alphaCd\":\"XOF\",\"currNam\":\"CFA FRANC BCEAO\"},{\"alphaCd\":\"XAF\",\"currNam\":\"CFA FRANC BEAC\"},{\"alphaCd\":\"XPF\",\"currNam\":\"CFP FRANC\"},{\"alphaCd\":\"CLP\",\"currNam\":\"CHILEAN PESO\"},{\"alphaCd\":\"CNY\",\"currNam\":\"CHINA YUAN RENMINBI\"},{\"alphaCd\":\"COP\",\"currNam\":\"COLOMBIAN PESO\"},{\"alphaCd\":\"KMF\",\"currNam\":\"COMOROS FRANC\"},{\"alphaCd\":\"CDF\",\"currNam\":\"CONGOLESE FRANC\"},{\"alphaCd\":\"CRC\",\"currNam\":\"COSTA RICA COLON\"},{\"alphaCd\":\"CUP\",\"currNam\":\"CUBAN PESO\"},{\"alphaCd\":\"CZK\",\"currNam\":\"CZECH KORUNA\"},{\"alphaCd\":\"DKK\",\"currNam\":\"DANISH KRONE\"},{\"alphaCd\":\"DJF\",\"currNam\":\"DJIBOUTI FRANC\"},{\"alphaCd\":\"DOP\",\"currNam\":\"DOMINICAN PESO\"},{\"alphaCd\":\"XCD\",\"currNam\":\"EAST CARIBBEAN DOLLAR\"},{\"alphaCd\":\"EGP\",\"currNam\":\"EGYPTIAN POUND\"},{\"alphaCd\":\"SVC\",\"currNam\":\"EL SALVADOR COLON   \"},{\"alphaCd\":\"ETB\",\"currNam\":\"ETHIOPIA BIRR\"},{\"alphaCd\":\"EUR\",\"currNam\":\"EURO\"},{\"alphaCd\":\"FKP\",\"currNam\":\"FALKLAND ISLAND POUND\"},{\"alphaCd\":\"FJD\",\"currNam\":\"FIJI DOLLAR\"},{\"alphaCd\":\"GMD\",\"currNam\":\"GAMBIA DALASI\"},{\"alphaCd\":\"GEL\",\"currNam\":\"GEORGIAN LARI\"},{\"alphaCd\":\"GHS\",\"currNam\":\"GHANAIAN CEDI\"},{\"alphaCd\":\"GIP\",\"currNam\":\"GIBRALTAR POUND    \"},{\"alphaCd\":\"GBP\",\"currNam\":\"GREAT BRITISH POUND\"},{\"alphaCd\":\"GTQ\",\"currNam\":\"GUATEMALA QUETZAL   \"},{\"alphaCd\":\"GNF\",\"currNam\":\"GUINEA FRANC\"},{\"alphaCd\":\"GYD\",\"currNam\":\"GUYANA DOLLAR\"},{\"alphaCd\":\"HTG\",\"currNam\":\"HAITI GOURDE\"},{\"alphaCd\":\"HNL\",\"currNam\":\"HONDURAS LEMPIRA\"},{\"alphaCd\":\"HKD\",\"currNam\":\"HONG KONG DOLLAR\"},{\"alphaCd\":\"HUF\",\"currNam\":\"HUNGARIAN FORINT\"},{\"alphaCd\":\"ISK\",\"currNam\":\"ICELANDIC KRONA\"},{\"alphaCd\":\"INR\",\"currNam\":\"INDIAN RUPEE\"},{\"alphaCd\":\"IDR\",\"currNam\":\"INDONESIAN RUPIAH\"},{\"alphaCd\":\"IQD\",\"currNam\":\"IRAQ DINAR\"},{\"alphaCd\":\"ILS\",\"currNam\":\"ISRAELI SHEQEL\"},{\"alphaCd\":\"JMD\",\"currNam\":\"JAMAICAN DOLLAR\"},{\"alphaCd\":\"JPY\",\"currNam\":\"JAPANESE YEN\"},{\"alphaCd\":\"JOD\",\"currNam\":\"JORDAN DINAR\"},{\"alphaCd\":\"KZT\",\"currNam\":\"KAZAKHSTAN TENGE    \"},{\"alphaCd\":\"KES\",\"currNam\":\"KENYAN SHILLING\"},{\"alphaCd\":\"KWD\",\"currNam\":\"KUWAITI DINAR      \"},{\"alphaCd\":\"KGS\",\"currNam\":\"KYRGYZSTAN SOM      \"},{\"alphaCd\":\"LAK\",\"currNam\":\"LAOTIAN KIP\"},{\"alphaCd\":\"LBP\",\"currNam\":\"LEBANESE POUND     \"},{\"alphaCd\":\"LSL\",\"currNam\":\"LESOTHO LOTI        \"},{\"alphaCd\":\"LRD\",\"currNam\":\"LIBERIAN DOLLAR\"},{\"alphaCd\":\"LYD\",\"currNam\":\"LIBYA DINAR\"},{\"alphaCd\":\"MOP\",\"currNam\":\"MACAU PATACA \"},{\"alphaCd\":\"MKD\",\"currNam\":\"MACEDONIA DENAR\"},{\"alphaCd\":\"MGA\",\"currNam\":\"MALAGASCY ARIARY\"},{\"alphaCd\":\"MWK\",\"currNam\":\"MALAWI KWACHA       \"},{\"alphaCd\":\"MYR\",\"currNam\":\"MALAYSIAN RINGGIT\"},{\"alphaCd\":\"MVR\",\"currNam\":\"MALDIVE RUFIYAA\"},{\"alphaCd\":\"MRU\",\"currNam\":\"MAURITANIA OUGUIYA NEW\"},{\"alphaCd\":\"MUR\",\"currNam\":\"MAURITIAN RUPEE\"},{\"alphaCd\":\"MXN\",\"currNam\":\"MEXICAN PESO\"},{\"alphaCd\":\"MDL\",\"currNam\":\"MOLDOVA LEU        \"},{\"alphaCd\":\"MNT\",\"currNam\":\"MONGOLIA TUGRIK    \"},{\"alphaCd\":\"MAD\",\"currNam\":\"MOROCCAN DIRHAM\"},{\"alphaCd\":\"MZN\",\"currNam\":\"MOZAMBIQUE METICAL\"},{\"alphaCd\":\"MMK\",\"currNam\":\"MYANMAR KYAT    \"},{\"alphaCd\":\"NAD\",\"currNam\":\"NAMIBIA DOLLAR\"},{\"alphaCd\":\"NPR\",\"currNam\":\"NEPALESE RUPEE  \"},{\"alphaCd\":\"NZD\",\"currNam\":\"NEW ZEALAND DOLLAR\"},{\"alphaCd\":\"NIO\",\"currNam\":\"NICARAGUA CORDOBA ORO\"},{\"alphaCd\":\"NGN\",\"currNam\":\"NIGERIAN NAIRA     \"},{\"alphaCd\":\"NOK\",\"currNam\":\"NORWEGIAN KRONE\"},{\"alphaCd\":\"OMR\",\"currNam\":\"OMAN RIAL\"},{\"alphaCd\":\"PKR\",\"currNam\":\"PAKISTANI RUPEE\"},{\"alphaCd\":\"PAB\",\"currNam\":\"PANAMA BALBOA\"},{\"alphaCd\":\"PGK\",\"currNam\":\"PAPUA NEW GUINEA KINA\"},{\"alphaCd\":\"PYG\",\"currNam\":\"PARAGUAY GUARANI\"},{\"alphaCd\":\"PEN\",\"currNam\":\"PERU NUEVO SOL     \"},{\"alphaCd\":\"PHP\",\"currNam\":\"PHILIPPINE PESO\"},{\"alphaCd\":\"PLN\",\"currNam\":\"POLISH ZLOTY\"},{\"alphaCd\":\"QAR\",\"currNam\":\"QATAR RIAL\"},{\"alphaCd\":\"RON\",\"currNam\":\"ROMANIAN LEU\"},{\"alphaCd\":\"RUB\",\"currNam\":\"RUSSIAN RUBLE\"},{\"alphaCd\":\"RWF\",\"currNam\":\"RWANDA FRANC\"},{\"alphaCd\":\"SHP\",\"currNam\":\"SAINT HELENA POUND\"},{\"alphaCd\":\"WST\",\"currNam\":\"SAMOA TALA    \"},{\"alphaCd\":\"STN\",\"currNam\":\"SAO TOME ANDPRINCIPE DOBRA NEW\"},{\"alphaCd\":\"SAR\",\"currNam\":\"SAUDI ARABIA RIYAL\"},{\"alphaCd\":\"RSD\",\"currNam\":\"SERBIAN DINAR\"},{\"alphaCd\":\"SCR\",\"currNam\":\"SEYCHELLES RUPEE\"},{\"alphaCd\":\"SLE\",\"currNam\":\"SIERRA LEONE SLE\"},{\"alphaCd\":\"SGD\",\"currNam\":\"SINGAPORE DOLLAR\"},{\"alphaCd\":\"SBD\",\"currNam\":\"SOLOMON ISLAND DOLLAR \"},{\"alphaCd\":\"SOS\",\"currNam\":\"SOMALI SHILLING\"},{\"alphaCd\":\"ZAR\",\"currNam\":\"SOUTH AFRICAN RAND\"},{\"alphaCd\":\"KRW\",\"currNam\":\"SOUTH KOREAN WON\"},{\"alphaCd\":\"SSP\",\"currNam\":\"SOUTH SUDAN POUND   \"},{\"alphaCd\":\"LKR\",\"currNam\":\"SRI LANKAN RUPEE\"},{\"alphaCd\":\"SDG\",\"currNam\":\"SUDANESE POUND\"},{\"alphaCd\":\"SRD\",\"currNam\":\"SURINAME DOLLAR     \"},{\"alphaCd\":\"SZL\",\"currNam\":\"SWAZILAND LILANGENI \"},{\"alphaCd\":\"SEK\",\"currNam\":\"SWEDISH KRONA\"},{\"alphaCd\":\"CHF\",\"currNam\":\"SWISS FRANC\"},{\"alphaCd\":\"TWD\",\"currNam\":\"TAIWAN DOLLAR\"},{\"alphaCd\":\"TJS\",\"currNam\":\"TAJIKISTAN SOMONI   \"},{\"alphaCd\":\"TZS\",\"currNam\":\"TANZANIAN SHILLING  \"},{\"alphaCd\":\"THB\",\"currNam\":\"THAI BAHT\"},{\"alphaCd\":\"TOP\",\"currNam\":\"TONGA PAANGA\"},{\"alphaCd\":\"TTD\",\"currNam\":\"TRINIDAD AND TOGABO DOLLAR\"},{\"alphaCd\":\"TND\",\"currNam\":\"TUNISIAN DINAR\"},{\"alphaCd\":\"TRY\",\"currNam\":\"TURKISH LIRA\"},{\"alphaCd\":\"TMT\",\"currNam\":\"TURKMENISTAN MANAT  \"},{\"alphaCd\":\"UGX\",\"currNam\":\"UGANDA SHILLING\"},{\"alphaCd\":\"UAH\",\"currNam\":\"UKRAINIAN HRYVNIA\"},{\"alphaCd\":\"AED\",\"currNam\":\"UNITED ARAB EMIRATES DIRHAM\"},{\"alphaCd\":\"USD\",\"currNam\":\"UNITED STATES DOLLAR\"},{\"alphaCd\":\"UYU\",\"currNam\":\"URUGUAY PESO\"},{\"alphaCd\":\"UZS\",\"currNam\":\"UZBEKISTAN SUM      \"},{\"alphaCd\":\"VUV\",\"currNam\":\"VANUATU VATU        \"},{\"alphaCd\":\"VES\",\"currNam\":\"VENEZUELAN BOLIVAR SOBERANO   \"},{\"alphaCd\":\"VND\",\"currNam\":\"VIETNAM DONG\"},{\"alphaCd\":\"YER\",\"currNam\":\"YEMEN RIAL\"},{\"alphaCd\":\"ZMW\",\"currNam\":\"ZAMBIA KWACHA\"},{\"alphaCd\":\"ZWG\",\"currNam\":\"ZIMBABWE GOLD\"}]}}",
+        "headers": {
+          "content-encoding": "gzip",
+          "content-length": "1886",
+          "content-type": "application/json",
+          "date": "Thu, 24 Dec 2026 22:15:12 GMT",
+          "set-cookie": "_abck=EBD7BB784983FECC82555F33ABC7705D~-1~YAAQcFXIF/PginqiAQAAUmEfqhEO05VQw6Tjl64hZVYS+ZxQHR0HGaRvujRZRFndalVLyCvqDUeF6AquS2lvNJpKvyTlqWnEHd4yEQICcQPLZrPwV8CT0n2jOdOQwSmw07LXdLX5EYEHKvenSm0YUJQd9m2+i3dxkHkJh4LulJKk7A6YOaIWh6lwQl0dZ+axnGtH7aK75QzDmsFktTrdTpnn1noPd1PEWluYBd7GryZM+rItg9wVl8Cv3qlmHX0tWQpib0xaHVXy+ZlJVVA1jByJ2Wa4CqUzxGT+Xfc1Dg2RIl7yanV1J5peQvqLuPUBvP2/hpqmaZ6JuwOFdlTYcMjeE4Y6eZF2pkai2PjlNVcC8BsV/gIxBQTDKVaxeYodH+q9CPj/xSkXZn2LR1dz3vpvy2D/NxwTeL23vawwsoIxK3EvmXViCuEsWCYPfsGvRGJecG+a3U6NpuIM~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:12 GMT; Max-Age=31536000; Secure, ak_bmsc=E3C1AB5119D2AE06A7B67F7462DDA03B~000000000000000000000000000000~YAAQcFXIF/TginqiAQAAUmEfqgKXuRYglb0TJuPSlt3/2vHWz+DWnwq/JEFQrVMAWUKKRwchmkUe3f9qDAepRojnGvcPZ/bdzdlsyqbhR6sRNkuNXy1vUe8ETVyx9Lwq0EAPjBlDULw9UxhZmsdv8ZInbsGSC1MhUXDyg8KB0/sP0k0IyOOSaigHf2UJCX7EBgjYwOKXrO4nMoZUwORJw87W/PyHsq++SdvnhqSdHxnVcO1PwKY9d+d7v6KRtr+s/uS4RB+GkGTonoxn0M20/ytIdRMu64YHczKThZr8yWB8BDClHXVTQ3HH6yYcgFUiQ8tO8+cLB4DvkOQj9j+v00cgQgP73qI2CLzMz7kthaE8xYCgLqnNhqFtjB+j57CE2+hwP055QNxdauVkl65WPA==; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:12 GMT; Max-Age=7200; HttpOnly, bm_sz=8E17657B70361AF39CA73F1B3178AA27~YAAQcFXIF/XginqiAQAAUmEfqgITd5F5u9S/OMZF0eSZvpUFieXm0mSLiwF0nc3jZtT/78fR8hQVcna47Mis7tVpoYdQD/R2Aeq1+FSGVuzaDyb38gWyQ8KnEWa8sAMItvr97nfD8YG+YwXwjbyjJXf0NyvLzXLySuWtfBblOC7q4m84qFda8EIcbpf5ncUa7aNHZUk3+2JWxXTtYnVNgd8xJpXiL5gqB3uOT8ArWAhilbtjHh4D1zECweHiqeDBExOiQGUBQpezeO3nLhBZke5lCDBJIUZh4cEcwgV7SSWE0rZXzMcC/57lFHMR3ykLyvivEmM/gP3eYcNUS8nNL2PWCTyv6k20nipO3TIH2PLHO1YDC8sh6na5qupHBPpqEvjhbJfi7yHlCE79+LvdgwBV~3684407~4408115; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:12 GMT; Max-Age=14400",
+          "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
+          "traceresponse": "00-29358cbe4155da961c92219c08467702-2f483dea3b643b74-00",
+          "vary": "Accept-Encoding",
+          "x-content-type-options": "nosniff",
+          "x-dt-tracestate": "5c24aa51-2c374e65@dt",
+          "x-frame-options": "SAMEORIGIN",
+          "x-mc-correlation-id": "e34c1a77a9c81998a77288ab439ec342",
+          "x-vcap-request-id": "f9d8285d-902d-4bbc-63d8-38dc6bc78757",
+          "x-xss-protection": "1; mode=block"
+        },
+        "primary_ip": "23.198.79.154",
+        "status_code": 200,
+        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
+      }
+    },
+    {
+      "attempt": 1,
+      "fetched_at_utc": "2026-12-24T22:15:13.503602Z",
+      "request": {
+        "headers": {
+          "Accept": "application/json, text/plain, */*",
+          "Referer": "https://www.mastercard.com/in/en/personal/get-support/currency-exchange-rate-converter.html"
+        },
+        "method": "GET",
+        "params": {},
+        "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
+      },
+      "response": {
+        "body_text": "{\"data\":{\"currencies\":[{\"alphaCd\":\"AFN\",\"currNam\":\"AFGHANISTAN AFGHANI\"},{\"alphaCd\":\"ALL\",\"currNam\":\"ALBANIAN LEK\"},{\"alphaCd\":\"DZD\",\"currNam\":\"ALGERIAN DINAR\"},{\"alphaCd\":\"AOA\",\"currNam\":\"ANGOLAN KWANZA\"},{\"alphaCd\":\"ARS\",\"currNam\":\"ARGENTINE PESO\"},{\"alphaCd\":\"AMD\",\"currNam\":\"ARMENIAN DRAM\"},{\"alphaCd\":\"AWG\",\"currNam\":\"ARUBAN GUILDER\"},{\"alphaCd\":\"AUD\",\"currNam\":\"AUSTRALIAN DOLLAR\"},{\"alphaCd\":\"AZN\",\"currNam\":\"AZERBAIJAN MANAT\"},{\"alphaCd\":\"BSD\",\"currNam\":\"BAHAMIAN DOLLAR\"},{\"alphaCd\":\"BHD\",\"currNam\":\"BAHRAIN DINAR\"},{\"alphaCd\":\"BDT\",\"currNam\":\"BANGLADESH TAKA\"},{\"alphaCd\":\"BBD\",\"currNam\":\"BARBADOS DOLLAR\"},{\"alphaCd\":\"BYN\",\"currNam\":\"BELARUSSIAN RUBLE\"},{\"alphaCd\":\"BZD\",\"currNam\":\"BELIZE DOLLAR \"},{\"alphaCd\":\"BMD\",\"currNam\":\"BERMUDAN DOLLAR\"},{\"alphaCd\":\"BTN\",\"currNam\":\"BHUTANESE NGULTRUM  \"},{\"alphaCd\":\"BOB\",\"currNam\":\"BOLIVIAN BOLIVIANO\"},{\"alphaCd\":\"BAM\",\"currNam\":\"BOSNIAN CONVERTIBLE MARK\"},{\"alphaCd\":\"BWP\",\"currNam\":\"BOTSWANA PULA\"},{\"alphaCd\":\"BRL\",\"currNam\":\"BRAZILIAN REAL\"},{\"alphaCd\":\"BND\",\"currNam\":\"BRUNEI DOLLAR\"},{\"alphaCd\":\"BIF\",\"currNam\":\"BURUNDI FRANC\"},{\"alphaCd\":\"KHR\",\"currNam\":\"CAMBODIAN RIEL\"},{\"alphaCd\":\"CAD\",\"currNam\":\"CANADIAN DOLLAR\"},{\"alphaCd\":\"CVE\",\"currNam\":\"CAPE VERDE ESCUDO\"},{\"alphaCd\":\"XCG\",\"currNam\":\"CARIBBEAN GUILDER\"},{\"alphaCd\":\"KYD\",\"currNam\":\"CAYMAN ISLAND DOLLAR   \"},{\"alphaCd\":\"XOF\",\"currNam\":\"CFA FRANC BCEAO\"},{\"alphaCd\":\"XAF\",\"currNam\":\"CFA FRANC BEAC\"},{\"alphaCd\":\"XPF\",\"currNam\":\"CFP FRANC\"},{\"alphaCd\":\"CLP\",\"currNam\":\"CHILEAN PESO\"},{\"alphaCd\":\"CNY\",\"currNam\":\"CHINA YUAN RENMINBI\"},{\"alphaCd\":\"COP\",\"currNam\":\"COLOMBIAN PESO\"},{\"alphaCd\":\"KMF\",\"currNam\":\"COMOROS FRANC\"},{\"alphaCd\":\"CDF\",\"currNam\":\"CONGOLESE FRANC\"},{\"alphaCd\":\"CRC\",\"currNam\":\"COSTA RICA COLON\"},{\"alphaCd\":\"CUP\",\"currNam\":\"CUBAN PESO\"},{\"alphaCd\":\"CZK\",\"currNam\":\"CZECH KORUNA\"},{\"alphaCd\":\"DKK\",\"currNam\":\"DANISH KRONE\"},{\"alphaCd\":\"DJF\",\"currNam\":\"DJIBOUTI FRANC\"},{\"alphaCd\":\"DOP\",\"currNam\":\"DOMINICAN PESO\"},{\"alphaCd\":\"XCD\",\"currNam\":\"EAST CARIBBEAN DOLLAR\"},{\"alphaCd\":\"EGP\",\"currNam\":\"EGYPTIAN POUND\"},{\"alphaCd\":\"SVC\",\"currNam\":\"EL SALVADOR COLON   \"},{\"alphaCd\":\"ETB\",\"currNam\":\"ETHIOPIA BIRR\"},{\"alphaCd\":\"EUR\",\"currNam\":\"EURO\"},{\"alphaCd\":\"FKP\",\"currNam\":\"FALKLAND ISLAND POUND\"},{\"alphaCd\":\"FJD\",\"currNam\":\"FIJI DOLLAR\"},{\"alphaCd\":\"GMD\",\"currNam\":\"GAMBIA DALASI\"},{\"alphaCd\":\"GEL\",\"currNam\":\"GEORGIAN LARI\"},{\"alphaCd\":\"GHS\",\"currNam\":\"GHANAIAN CEDI\"},{\"alphaCd\":\"GIP\",\"currNam\":\"GIBRALTAR POUND    \"},{\"alphaCd\":\"GBP\",\"currNam\":\"GREAT BRITISH POUND\"},{\"alphaCd\":\"GTQ\",\"currNam\":\"GUATEMALA QUETZAL   \"},{\"alphaCd\":\"GNF\",\"currNam\":\"GUINEA FRANC\"},{\"alphaCd\":\"GYD\",\"currNam\":\"GUYANA DOLLAR\"},{\"alphaCd\":\"HTG\",\"currNam\":\"HAITI GOURDE\"},{\"alphaCd\":\"HNL\",\"currNam\":\"HONDURAS LEMPIRA\"},{\"alphaCd\":\"HKD\",\"currNam\":\"HONG KONG DOLLAR\"},{\"alphaCd\":\"HUF\",\"currNam\":\"HUNGARIAN FORINT\"},{\"alphaCd\":\"ISK\",\"currNam\":\"ICELANDIC KRONA\"},{\"alphaCd\":\"INR\",\"currNam\":\"INDIAN RUPEE\"},{\"alphaCd\":\"IDR\",\"currNam\":\"INDONESIAN RUPIAH\"},{\"alphaCd\":\"IQD\",\"currNam\":\"IRAQ DINAR\"},{\"alphaCd\":\"ILS\",\"currNam\":\"ISRAELI SHEQEL\"},{\"alphaCd\":\"JMD\",\"currNam\":\"JAMAICAN DOLLAR\"},{\"alphaCd\":\"JPY\",\"currNam\":\"JAPANESE YEN\"},{\"alphaCd\":\"JOD\",\"currNam\":\"JORDAN DINAR\"},{\"alphaCd\":\"KZT\",\"currNam\":\"KAZAKHSTAN TENGE    \"},{\"alphaCd\":\"KES\",\"currNam\":\"KENYAN SHILLING\"},{\"alphaCd\":\"KWD\",\"currNam\":\"KUWAITI DINAR      \"},{\"alphaCd\":\"KGS\",\"currNam\":\"KYRGYZSTAN SOM      \"},{\"alphaCd\":\"LAK\",\"currNam\":\"LAOTIAN KIP\"},{\"alphaCd\":\"LBP\",\"currNam\":\"LEBANESE POUND     \"},{\"alphaCd\":\"LSL\",\"currNam\":\"LESOTHO LOTI        \"},{\"alphaCd\":\"LRD\",\"currNam\":\"LIBERIAN DOLLAR\"},{\"alphaCd\":\"LYD\",\"currNam\":\"LIBYA DINAR\"},{\"alphaCd\":\"MOP\",\"currNam\":\"MACAU PATACA \"},{\"alphaCd\":\"MKD\",\"currNam\":\"MACEDONIA DENAR\"},{\"alphaCd\":\"MGA\",\"currNam\":\"MALAGASCY ARIARY\"},{\"alphaCd\":\"MWK\",\"currNam\":\"MALAWI KWACHA       \"},{\"alphaCd\":\"MYR\",\"currNam\":\"MALAYSIAN RINGGIT\"},{\"alphaCd\":\"MVR\",\"currNam\":\"MALDIVE RUFIYAA\"},{\"alphaCd\":\"MRU\",\"currNam\":\"MAURITANIA OUGUIYA NEW\"},{\"alphaCd\":\"MUR\",\"currNam\":\"MAURITIAN RUPEE\"},{\"alphaCd\":\"MXN\",\"currNam\":\"MEXICAN PESO\"},{\"alphaCd\":\"MDL\",\"currNam\":\"MOLDOVA LEU        \"},{\"alphaCd\":\"MNT\",\"currNam\":\"MONGOLIA TUGRIK    \"},{\"alphaCd\":\"MAD\",\"currNam\":\"MOROCCAN DIRHAM\"},{\"alphaCd\":\"MZN\",\"currNam\":\"MOZAMBIQUE METICAL\"},{\"alphaCd\":\"MMK\",\"currNam\":\"MYANMAR KYAT    \"},{\"alphaCd\":\"NAD\",\"currNam\":\"NAMIBIA DOLLAR\"},{\"alphaCd\":\"NPR\",\"currNam\":\"NEPALESE RUPEE  \"},{\"alphaCd\":\"NZD\",\"currNam\":\"NEW ZEALAND DOLLAR\"},{\"alphaCd\":\"NIO\",\"currNam\":\"NICARAGUA CORDOBA ORO\"},{\"alphaCd\":\"NGN\",\"currNam\":\"NIGERIAN NAIRA     \"},{\"alphaCd\":\"NOK\",\"currNam\":\"NORWEGIAN KRONE\"},{\"alphaCd\":\"OMR\",\"currNam\":\"OMAN RIAL\"},{\"alphaCd\":\"PKR\",\"currNam\":\"PAKISTANI RUPEE\"},{\"alphaCd\":\"PAB\",\"currNam\":\"PANAMA BALBOA\"},{\"alphaCd\":\"PGK\",\"currNam\":\"PAPUA NEW GUINEA KINA\"},{\"alphaCd\":\"PYG\",\"currNam\":\"PARAGUAY GUARANI\"},{\"alphaCd\":\"PEN\",\"currNam\":\"PERU NUEVO SOL     \"},{\"alphaCd\":\"PHP\",\"currNam\":\"PHILIPPINE PESO\"},{\"alphaCd\":\"PLN\",\"currNam\":\"POLISH ZLOTY\"},{\"alphaCd\":\"QAR\",\"currNam\":\"QATAR RIAL\"},{\"alphaCd\":\"RON\",\"currNam\":\"ROMANIAN LEU\"},{\"alphaCd\":\"RUB\",\"currNam\":\"RUSSIAN RUBLE\"},{\"alphaCd\":\"RWF\",\"currNam\":\"RWANDA FRANC\"},{\"alphaCd\":\"SHP\",\"currNam\":\"SAINT HELENA POUND\"},{\"alphaCd\":\"WST\",\"currNam\":\"SAMOA TALA    \"},{\"alphaCd\":\"STN\",\"currNam\":\"SAO TOME ANDPRINCIPE DOBRA NEW\"},{\"alphaCd\":\"SAR\",\"currNam\":\"SAUDI ARABIA RIYAL\"},{\"alphaCd\":\"RSD\",\"currNam\":\"SERBIAN DINAR\"},{\"alphaCd\":\"SCR\",\"currNam\":\"SEYCHELLES RUPEE\"},{\"alphaCd\":\"SLE\",\"currNam\":\"SIERRA LEONE SLE\"},{\"alphaCd\":\"SGD\",\"currNam\":\"SINGAPORE DOLLAR\"},{\"alphaCd\":\"SBD\",\"currNam\":\"SOLOMON ISLAND DOLLAR \"},{\"alphaCd\":\"SOS\",\"currNam\":\"SOMALI SHILLING\"},{\"alphaCd\":\"ZAR\",\"currNam\":\"SOUTH AFRICAN RAND\"},{\"alphaCd\":\"KRW\",\"currNam\":\"SOUTH KOREAN WON\"},{\"alphaCd\":\"SSP\",\"currNam\":\"SOUTH SUDAN POUND   \"},{\"alphaCd\":\"LKR\",\"currNam\":\"SRI LANKAN RUPEE\"},{\"alphaCd\":\"SDG\",\"currNam\":\"SUDANESE POUND\"},{\"alphaCd\":\"SRD\",\"currNam\":\"SURINAME DOLLAR     \"},{\"alphaCd\":\"SZL\",\"currNam\":\"SWAZILAND LILANGENI \"},{\"alphaCd\":\"SEK\",\"currNam\":\"SWEDISH KRONA\"},{\"alphaCd\":\"CHF\",\"currNam\":\"SWISS FRANC\"},{\"alphaCd\":\"TWD\",\"currNam\":\"TAIWAN DOLLAR\"},{\"alphaCd\":\"TJS\",\"currNam\":\"TAJIKISTAN SOMONI   \"},{\"alphaCd\":\"TZS\",\"currNam\":\"TANZANIAN SHILLING  \"},{\"alphaCd\":\"THB\",\"currNam\":\"THAI BAHT\"},{\"alphaCd\":\"TOP\",\"currNam\":\"TONGA PAANGA\"},{\"alphaCd\":\"TTD\",\"currNam\":\"TRINIDAD AND TOGABO DOLLAR\"},{\"alphaCd\":\"TND\",\"currNam\":\"TUNISIAN DINAR\"},{\"alphaCd\":\"TRY\",\"currNam\":\"TURKISH LIRA\"},{\"alphaCd\":\"TMT\",\"currNam\":\"TURKMENISTAN MANAT  \"},{\"alphaCd\":\"UGX\",\"currNam\":\"UGANDA SHILLING\"},{\"alphaCd\":\"UAH\",\"currNam\":\"UKRAINIAN HRYVNIA\"},{\"alphaCd\":\"AED\",\"currNam\":\"UNITED ARAB EMIRATES DIRHAM\"},{\"alphaCd\":\"USD\",\"currNam\":\"UNITED STATES DOLLAR\"},{\"alphaCd\":\"UYU\",\"currNam\":\"URUGUAY PESO\"},{\"alphaCd\":\"UZS\",\"currNam\":\"UZBEKISTAN SUM      \"},{\"alphaCd\":\"VUV\",\"currNam\":\"VANUATU VATU        \"},{\"alphaCd\":\"VES\",\"currNam\":\"VENEZUELAN BOLIVAR SOBERANO   \"},{\"alphaCd\":\"VND\",\"currNam\":\"VIETNAM DONG\"},{\"alphaCd\":\"YER\",\"currNam\":\"YEMEN RIAL\"},{\"alphaCd\":\"ZMW\",\"currNam\":\"ZAMBIA KWACHA\"},{\"alphaCd\":\"ZWG\",\"currNam\":\"ZIMBABWE GOLD\"}]}}",
+        "headers": {
+          "content-encoding": "gzip",
+          "content-length": "1886",
+          "content-type": "application/json",
+          "date": "Thu, 24 Dec 2026 22:15:13 GMT",
+          "set-cookie": "_abck=E3E679887065EA1F304D4290B3D7289B~-1~YAAQ4wwDFzBF6aaiAQAAVmMfqhEluxI4BMYj3Oomyx/lJHB6Zp735ibBSrpDosw1fBCOeE2mOhnxtMV6iNUhuXPGLmUiYPiwGANDdIuoQc1Bh4YvHfuZnoYtx2NTG45N+B8VrYxmdTcvH7oXG/jK1k+c7LzXkwqlNi6Te43Z0DAFR2J0fDkdVYYNlEvl42UfdAJ/DqjJH6PtcUND3JV3aiwdJLelIvp9X2V60cCs8WXvwD/XK8uwoD0AlNvEZldpQSPMgcFglOHHz/J0n4IZTdhTRw5O8+WqCI7xAIjkk0b1TvcLIkZ90pynn8wK2UsEzWZPsod40ssXA3bbTNuZSa4V6OpciRPPr+ooQU2HN2ooz01d1ZXZkg6IUR0qvZemke32ChuHeBF/RvKq9uMAV4wH+3YCf5CnZsDsCjYkj4a7tTiscXh9NJJVpmOEGgQgmSq5JzqIyKJfGWqE~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:13 GMT; Max-Age=31536000; Secure, ak_bmsc=CC2EFBA1ABC7F2D39C78A9DD1E075711~000000000000000000000000000000~YAAQ4wwDFzFF6aaiAQAAVmMfqgJg/64DA5Tqmqs4l6orb/RO4wOHfNkL/+Ut87AeJ+HeYPEbofMvTvf3DsJqV2aK1QY0INRSe+qXTAW2WjcTWfRcwfcaYSQn3KczUGNZ03y3f4ENHvRNZkYFbrFhYVwI1lUmBcNidz31wWCfxol2+OgjKTxwc00SQ1Ssw5wTVnSfUG54EotMU66dxKakvCP+Dk/2wtNgCP/Cck0OWJGGXmgbVwN+x1UAq5y5Nao+U9ee/di7Y9989P6Gz4OMlAoJ3foMijjfywRHqzVesk36oVVtmI3VPFIlEMgLusNMmuHmqdD0BO2538/r7MJU4SEJJH4EXlaMzLGGTrtvcR4O9X469x7xgruq45yYYrlPsdDNV7Izl0EOsHV6ovhQp6Co; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:13 GMT; Max-Age=7200; HttpOnly, bm_sz=2A4C94AAE7E4A16BC7F314DB5D76F18C~YAAQ4wwDFzJF6aaiAQAAVmMfqgKUyz/wDOPZ+N0SnO63ZCN6UEo0aKTPO5868BxwoDK89sT6sLp8tJMcmzfuPN2hh7inWf8FdgF2iZrsbnF0MsLv8p70o4ER2rIuKqyDIMGZhJTt9sR8lJWlvWYqwlWysjAhxW2AGPJ4EenyoBFn2EIE8x2tVPSiWoTpLuPE9HIFs1zu8+ObJTSR38Xc68JZ8eyYVp/+7XszD4/7QHXtao8ICD5Or3WeuItCmIkhb3CUqiow272Gon0NAW3lATTQqrofFWgVWsSlbWetL3+3hT6sUfEx3ulXBW7Uix5+QOSEbNDxoOdpcuwKLd7SlE6+KXMdtkTdXM/n1GrtX9CBuhx+r5CZnGaEoyNP8fnV08bDqdR1jkU7yM9AheRZz4tOoP4=~4602163~3359288; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:13 GMT; Max-Age=14400",
+          "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
+          "traceresponse": "00-3e93e12f66b176b505c3d9ac7ef5f929-1955c71a600059ea-00",
+          "vary": "Accept-Encoding",
+          "x-cnection": "close",
+          "x-content-type-options": "nosniff",
+          "x-dt-tracestate": "5c24aa51-2c374e65@dt",
+          "x-frame-options": "SAMEORIGIN",
+          "x-mc-correlation-id": "fc102702ad875fbfb91ed37f003c7950",
+          "x-vcap-request-id": "a1adaf53-6f60-4441-7d50-325436a6d5ce",
           "x-xss-protection": "1; mode=block"
         },
         "primary_ip": "104.81.165.82",
@@ -282,7 +286,7 @@
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:19.840505Z",
+      "fetched_at_utc": "2026-12-24T22:15:12.408358Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -298,26 +302,26 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:19 GMT",
-          "set-cookie": "_abck=238EF34FE26727E8ED040B512B1D59A0~-1~YAAQxQwDF1t/AYqiAQAAHiD5pBFGZwXhl1LggASWno+q22iWr7dXtvXOQAdKVYvvyMZKVSYjd8aNc6V6NK/NxG5EZ2aSC+MAUG311zy+3EVE4/O+xSfutUYdjlJDSDkkzxWuhhiA5iVQtaPNhgoMcIkiw4V79YSKBAm3ohP/PvDgxCBT3CtiudIe9075dDCXceg6EhnX4s+ohtrad/mr4QyDyrh1oNbq+geDzUJ2+wJ/KKq5Et/j3yLFvDHsqbWTlgB8uMV0ub984GvYf1NLofZUNXQCMTYsE/sMkW8ZqYQ/4OaSmq4SAOcbYohu9/Qv+Qm+knTs6drYckFe7st5nw8CZyQLYHG33meRI7KpoufQr5rws57rykHXNj6p9rmANb6/M4hs0m4iwDAcraE0acbklGkSfddeMnkTtai+7tZqalOF2o22oK+oEa3pOgAGU2iVsb/yLJA0kKqE~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:19 GMT; Max-Age=31536000; Secure, ak_bmsc=868592259D0610309E698F6A0A600E56~000000000000000000000000000000~YAAQxQwDF1x/AYqiAQAAHiD5pAI6pFT8U5YLDLVaT/SYKPHuwYMjtRYetBSw0hqUxQVQ9erK2giFXUc9DX+ujxLtKYXgU12/iTX5B4mgCjfus/Y+rBEwS0TnQM3oxJCa6z4KtBigeYLCimrdpREFwSDlaMPyrBcjrCvzdta71AERzhGfUWHlqstHBfkD+inwD59pndLC5ImY24alFKo855+r9jlDyWNpXr2k/XHBedEJezBz28Jz4zstgOZPAHgN9t61IQQzqABDjsbJqxfZ09foHD7G5GnEb087BRwtaT6ptWKaQLJPGOftAw0I0OCYW75P+ZF0pTW+21CGrN0g2/3LIUUb78f33XbEMUKWbCdNLPXPmVGyvgZOiX3xK7SOarbGlh05e7BPDBtPIXCMfw==; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:19 GMT; Max-Age=7200; HttpOnly, bm_sz=6CCBD1D535E5BA923F2C89917D2CFEE0~YAAQxQwDF11/AYqiAQAAHiD5pAKBACU2vggt/cjk6ert6xbbU5TLVV/3QSgw6Vg6Jqegift1tRZQdkpZtKAIOJ16jHa5xQnoBfhpILS+ODId8xn+2zcylP9WsBhy3fXbkqhi97O0vbs29vG+diT0goC5RRJAzrLm76N/Jef6zw/0B8QdeoyXoSSrvt6HtCXF7MvPpH1v+0N6BNH718b8xYmwH7b8l5Wi1Q1LGyjhIBqwFXftS0ntJcDPgVfpXIbvFkj3V7D/apaIKDx/Z9crRqFoZbRYxAC//5XGyaga1ylJL+3uSpTjnVi8sz1BYo1mGSKQcQpoUkEX4RmRMW8U1dEaXzKrXyA4LOlJDGuRoZ+1OERsd7UJd0ErdPYNPeo5l67jPbhAsQEHY2IdGXam6afL~3687489~3618885; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:19 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:12 GMT",
+          "set-cookie": "_abck=9E1A737A12FA948730634BE04B7EF87E~-1~YAAQkrvOF9BEtICiAQAAEl8fqhEh8CoZACygisIxnyUeYrK1f0J0wc+qSFqN8Tmu7fdRyw0yD7PZeDAMvVEVtmqpT2nYCkJnWV1e+ry+M2R5U5C34wzgcEEE7zLdq4x1740B2J9dFwQe5IKj+ADkETkKWIZQMrysGJZH2u7LyDEGsm9kp62Jxxo46BdHO5KLgDqndKExcsIFy2zycuIL+Wo7vgZypP0BIa8SDStLP5VrF8AnMl0bmMJL+QbK29KSFtFadlaEol0wqR1KojdUMcuMymNU424kQcRovkHNGDSSyaOXDkMRbequcSHs6/xpQA3Ho3y2jBj36hiwePk/fQoh5FRLVoA64PpiINGFcksjJbVaG09O3noaieS3symD7OD9PV1jNLbMYwSr4mLrBPOkluJ3VYraS7+aPVQ0nkDHhsjeonWLmlDvKV5SPVPGn+pCus62jlln6PQ/~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:12 GMT; Max-Age=31536000; Secure, ak_bmsc=AA62C6E19CF6FE92F8AFCBB531C7AB57~000000000000000000000000000000~YAAQkrvOF9FEtICiAQAAEl8fqgLbKs5Ov2NiIAxpxk//1WW6BwUwney2CVGJnd5iLYoe4N9OZm2vvV4ThtrxC8igIsK3WojGNB4gVEIr/u7A7ZqXzTcbMUCnM6XL5ekgNbd2zOXfEK+SDqRIQpndg2UyaBvQpR/bB6nCUK9uieU0XraerNx2E6eVN3humI5DK/1PGvQIAm/9zP+WuJBsEacMbUUyWSgVnanlZAXfpBGFvyL1c6V/9fznVIGDXCdMmlOfZ+NigPJnTVpzY+kvOOqFcKM9M2POmk2F/SfUi4EVpliMD+UPkP7Ws0SRtwbu2b/BqQD3HIL54dudg5LRIlNWfvpCpp8XN2MdbI7nyaynn/6xeGdbTVhZbEv90RnCI5bKIOpnffi3d1j4A8OmjQ==; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:12 GMT; Max-Age=7200; HttpOnly, bm_sz=87C58D91E4B688051FC5BBCEE8CF137C~YAAQkrvOF9JEtICiAQAAEl8fqgKtFXyg7mOhXSQPHsBbGcSj/Z5m9WYBA+pkK/h4J3zKMx5FdUAzr8FOhMtvRYTYRYiunpVzypTkmp9OhxOEky7QDxx/E9NzC4Az+y94RworhCDcUQz0F9Fw8Fw9+gxFKyH6h5FKb5rBz04k9fkrFAKyrOcybPEYpUmM3jKXB8rSq0i8eE9OLjCaHNBauS8Tj+FAXdULTtGPzOGZKpSVIuBTvNhR4V+sLh3z6I4Ux+ZVUhhAnpHCRmgal9e9GwW95a3+222owlCjv2oDlnWee1CT3fVR+CuyTWI+9gBNJEL9O3XcEK/J1PoxTl179VQIUrs0y54bgwZhrE0XX/lAwLD27gSqDKY+yHm9HyvehGNct2enrobosIO9xYpby1ub~3684407~4408115; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:12 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-b7c162b5687fb8c698c22a7a072d9606-387fcb832a8b9094-01",
+          "traceresponse": "00-a68cb7f36f52cd84df8a0255c1a2a71e-8f93f5d89168bf41-01",
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6d7cd47482fbe81c34b648a0b5199fe0",
-          "x-vcap-request-id": "1802eebe-9df0-4f50-56cd-b66faab6d41a",
+          "x-mc-correlation-id": "5ce9d299a973d0e6a8157181fe439993",
+          "x-vcap-request-id": "1f06a8c8-a977-41ec-5820-7d1e4ae8f602",
           "x-xss-protection": "1; mode=block"
         },
-        "primary_ip": "104.81.165.82",
+        "primary_ip": "23.222.166.214",
         "status_code": 200,
         "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
       }
     },
     {
       "attempt": 1,
-      "fetched_at_utc": "2026-12-23T22:15:20.907162Z",
+      "fetched_at_utc": "2026-12-24T22:15:30.467416Z",
       "request": {
         "headers": {
           "Accept": "application/json, text/plain, */*",
@@ -333,19 +337,19 @@
           "content-encoding": "gzip",
           "content-length": "1886",
           "content-type": "application/json",
-          "date": "Wed, 23 Dec 2026 22:15:20 GMT",
-          "set-cookie": "_abck=C977D929E51C7D58678D8EC58F029771~-1~YAAQjqErF/hVgY2iAQAAIyT5pBG4CTHY7a5ktBwDqWS8sHMecQ4v89Ts/Z7b5WON0eszppIxWvOj/+F7lovkGPsx60XoIUV9hZ9wfmCFW1zQdQieXDk+Cr8yCgLHeQMKqbw1FNC7xry96JVVyFu6YFCK6UnevAYzGr/oP97vcvCmjVNfd2fEacyJpi2NWd4LXPSsY/l2ARq69EQqlNF2T4ZJ7PJ4Z3Vxg/Dd1Ev1bF4TUlwma13amwvbydevxf/iEQrW/tnmDfb7lbRADEONma3h9ruE5CqD+G/0RXFKX3wWkzFNUdbVxO+B0DIqVjzUkbRmPaF1HROofZM87eJVhPcPWjFBn171F7u4Hrg34nAwbIa/vwSZ9lqxvOp8I/bYND9gpAn9wcsN7ODu8gkCJ8c5LcOq2R8C6adwyvHDFdZA8gyfNkfKlsCmpfbiqDrpDacJalOnm1CuLZ09~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Thu, 23 Dec 2027 22:15:20 GMT; Max-Age=31536000; Secure, ak_bmsc=1E1749D15DB0368F00DE2FE4A41E85D3~000000000000000000000000000000~YAAQjqErF/lVgY2iAQAAIyT5pAKI2iMPhCiSdc/bE99xr16iNgJlQ7FcO4uphJxpIZK/t+TJ2FjhEv3lMKghmtbMh1oRYFbeQIdoT2WWcjdo32Vt/ddMCKFnYPFq6Ho74lDbTw4JGelt8c/zBfV8Pl6BXtaj/xaMVEFDaMLQR17T/7RY5twiuSG+ZYUwsypHjgrVBSXveIhujSr+L7/FJrMcdHKOhdIsSKZORh9vVGqGPUravGWwDL+Zuwq3zjbfHpgyrCHP4RGQU6EIjE7Mbna/yqcv8LmgRdn2nf/h02IO1ZnQqKEJ6oflkpSqIlBHaWn2Cyia6X19LSHpD+BL8ZZnHgsOXNaTU+O5zHsuWRcTz6f+2KQmoCc4y4Xcs2k6ZWXJDfDYuUYunx8wZHm7; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 00:15:20 GMT; Max-Age=7200; HttpOnly, bm_sz=92135CE02BA734C707EDF633BB5DACE9~YAAQjqErF/pVgY2iAQAAIyT5pAIZov9NYSJL4bkPF3shT6XgRz4qr/JBxm9DBxheuO2UKORLkwQd9JGEp5ApNsxhreCI5XW/RMwQMVsvleuU68dNQv1ewMXmue4dhgxh37KfWB0lqO03rN4yI+9J0CDHHCKDShSgAtlPtWYM1Oa3/iJNGqGJZqWEO1Qa+BD/hxjw4bh70G1zHZxvp5trOjlBJ+5Y2oddfwBY8YKamsD7qId8y+XC/qM0evjXYbOdgD5py16pw0L5AimhNevMEWdd8z05FUHu/Z6bM8eX81qGBLojUZx9zbuIgQ1FRi/2zPeILLnRHNjc0/9VSVrMCUjrYEpqrC/bqzAd+6ivD9xmgYz4oy7Nc0KhtFuZLd4t1mrZZ3zk2pag+6vKgVVdxVA=~3556915~3487812; Domain=.mastercard.com; Path=/; Expires=Thu, 24 Dec 2026 02:15:20 GMT; Max-Age=14400",
+          "date": "Thu, 24 Dec 2026 22:15:30 GMT",
+          "set-cookie": "_abck=853291A7B99E33D342CED3415691C275~-1~YAAQcGw4F5v74YmiAQAAn6UfqhESeCLVWL2KABpnvae9Esyh5yqSuv3NEYCZqRHONdujGfTUl/+iBpZec1dkAqhxzpbH7XG8gN85DwRIA/O+khUVKXgnhfIB30nDjNLUTdkEnUMcMETNpJBvwIsCfNGSmfCs9KDUFK0AgiQ4v/cMR3oET1SLDdLBuhpt1V9snRdkt2Q4R8BrlLo2M8o2LG21RCz/tsLNSDgQdVDMS6c4gJLzqBfQNRUwjjvtKWOIB1w6Z40Ffhz/MnZW3bQaiUARsA1shvb7Wt4Vqb4hhEV1elLHUrAK2qA/TpL63nTW5I9JasqnnpzHV9HxX9nhHPAXy1mNeg8FE08dOP29GO7xpR1gyFlBiZkctTzkhV0cakacNfj5AJZ2g4gpkFEwIUUocYr1p/BdsXoR3iHZg78qWzsbZNTqSI5wzhGLIavm8meMggSc5A07PjRk~-1~-1~-1~-1~-1; Domain=.mastercard.com; Path=/; Expires=Fri, 24 Dec 2027 22:15:30 GMT; Max-Age=31536000; Secure, ak_bmsc=F1989BA97B4E6C3E4807CFB184F104BF~000000000000000000000000000000~YAAQcGw4F5z74YmiAQAAn6UfqgJElteC7yqMxC6mIEAuD8lkBwFpzci0BMJVFWhEBbz7UiDdMfN3PHa6PNb82Eq4JikI5Q/QJWwKXv4pm0YZPrci6EH++ED4iLjMmLpv//b4wNckNox1do6qcSM7T6mWucA1z4h4JK8qRUv9m77zLBqTd6+X43km4f4q/zAV0EekNtWScs7rkvS1ARHfEkOrCoYK0+AGA8A0I5YamazuJ11c8nFfz9AOa0KGj7vTHExyj4EvaLNPXX2uSqZT6Uv5L/7GqOywbLout7NRn7cc8EisMc3M+yVZ5i8LWAsFnOIKofZQ936RcF5tA9p8OprCfLqjPNaq+/hf0MfLkM8l19PQXfmOFZacdPEw0pVogWvHPcbJl7TkefsSlrT0; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 00:15:30 GMT; Max-Age=7200; HttpOnly, bm_sz=E3DA040CF5ED419E81828705ED8C5D34~YAAQcGw4F5374YmiAQAAn6UfqgIdaTQ1ojSBnl7QSsxbpGwPFcQlow9Oy77vAEMdS5wIQq3CoQIhz7E0luyPQU1HoPq+xa1sSFFo2wWXvZh1p1/ls+Am5JMopCUHXneTFmlSG2ddWjFN4Zk92GMwbzZcHloqrX5+MrBla9LuYiy7Vbf9KIIHr8H4wreY7Zruj9gBdPnytQMZGwA/FgwBLbFkvbSugHenfuaUIre88yyJPn51l8bes3c7cVteOSte+c822+cUagjenZd1N9rgAt8v6IFt6S6BrsYcQ7xNwXXiDWpAF9jhvbU34KTp+4WYZ9OylQLit9kLe0hFBMh67egqCN83206b1SVnfBvQ9EoGH+Yg2k2qZGEUuY2PtbBLJNc2tPW++8D0op8eTLwrmMI=~3425328~4473145; Domain=.mastercard.com; Path=/; Expires=Fri, 25 Dec 2026 02:15:30 GMT; Max-Age=14400",
           "strict-transport-security": "max-age=31536000 ; includeSubDomains ; preload",
-          "traceresponse": "00-e80f3ea4003880ed8b83a323a3875548-5fc8efa991b2df4e-01",
+          "traceresponse": "00-f14cac250ff35694c31eb39f17e3f7fb-a71e84a30fc4a873-00",
           "vary": "Accept-Encoding",
           "x-content-type-options": "nosniff",
           "x-dt-tracestate": "5c24aa51-2c374e65@dt",
           "x-frame-options": "SAMEORIGIN",
-          "x-mc-correlation-id": "6cd12069abe866547cbb3b47fdc860a3",
-          "x-vcap-request-id": "3fac6e96-7f0c-4c74-7980-b823e9476a24",
+          "x-mc-correlation-id": "d8f8c8a9a0282df5dd2e6c640d911ec6",
+          "x-vcap-request-id": "ad26e3ff-196e-4f9d-40d1-5d51e9808044",
           "x-xss-protection": "1; mode=block"
         },
-        "primary_ip": "184.25.128.235",
+        "primary_ip": "184.24.32.143",
         "status_code": 200,
         "url": "https://www.mastercard.com/marketingservices/public/mccom-services/currency-conversions/currencies"
       }
@@ -355,56 +359,56 @@
   "parts": [
     {
       "name": "shard-01.json",
-      "sha256": "2f458800e118f6ae237a372394c8d6f4b1cfffae9470b5a1e0d8f3b72250434c",
-      "size": 9361935
+      "sha256": "3d8525c7d1854afaecff72c1d779cd22996d9fd5b8080dda69823875776aff8e",
+      "size": 9364248
     },
     {
       "name": "shard-02.json",
-      "sha256": "5e918de23cd3eae627f42bef3718315cc6625c899b6d7f44af2fe4a35fab64fd",
-      "size": 9371335
+      "sha256": "d229986529bed2687dd9c214bd204153fcbb407aa88e4489782ce63fc459aaff",
+      "size": 9359026
     },
     {
       "name": "shard-03.json",
-      "sha256": "1aa4f1cc11f98cbe96e8777a6f176dbcef8eb6e5d56f852a7aa44b658e4a2751",
-      "size": 9369725
+      "sha256": "169b41565ff7ad634f508313524e25c4155ec3a2ff547527472188a50ff4e968",
+      "size": 9360876
     },
     {
       "name": "shard-04.json",
-      "sha256": "0ed8724f58f05dc0b578f5f5eb9576d42e83e2b14afd0e37de77d4feb23b2647",
-      "size": 9363872
+      "sha256": "f093cd3fd206aa859f9a5c7281dff3ca00621145e99844084801ef574e86c460",
+      "size": 9361686
     },
     {
       "name": "shard-05.json",
-      "sha256": "c2b9e7b7fc4715d4724b8c5ccf9fcafea6725b849eb294cffee2b0bc1c07f327",
-      "size": 9366260
+      "sha256": "41704b5ed5604a6c1a08b76e9ad4159b11c1101d081937a1ee874d1c38e3822b",
+      "size": 9365771
     },
     {
       "name": "shard-06.json",
-      "sha256": "bc0dca9746d82a8c67c20abc366f250bbc8c61dcc6aa2b83c5bb7eeb0bc8e171",
-      "size": 9359297
+      "sha256": "4299b70655e6d669fedbb3577ab7d93426903b3ccdf9964405afdfb26fc748d8",
+      "size": 9360795
     },
     {
       "name": "shard-07.json",
-      "sha256": "6f6a4cd1daf0ec05dc3ecb1b3f8480ca2c6ebac937050f4e7b1b59bb18b698a8",
-      "size": 9364128
+      "sha256": "b03e948c9a5b8b415e239fa8c183cfcbe57ed5d3a3e8aa1afd6bd4b4fb2d5f6c",
+      "size": 9363674
     },
     {
       "name": "shard-08.json",
-      "sha256": "c30ff5aed9ed2840f62906f341162ae67890b375d07e7a0b96889f968fdb5b02",
-      "size": 9362596
+      "sha256": "cc01ffe3515471ed8a7a7db3eaa1b8288e84bb1b7739964594860e22cb6e3500",
+      "size": 9372284
     },
     {
       "name": "shard-09.json",
-      "sha256": "1246642ed7e6e28d4f078ee53728fefede4ad49313d6f1980846513464ea1d40",
-      "size": 9368418
+      "sha256": "5fbccc6a8ebf97b82878f5e95f8fb14378c9a16b5cd2584aab1b6d56423f0d92",
+      "size": 9355832
     },
     {
       "name": "shard-10.json",
-      "sha256": "53a89b16076e18a68bd614b8ce4368b200989b588d1ed402d20ff08f37ea166b",
-      "size": 9363556
+      "sha256": "ee07077a3bab997c77cae59547eb6baf6a8967575b3d0e04edd42ee4c08e4552",
+      "size": 9361253
     }
   ],
   "parts_directory": "mastercard.parts",
   "provider": "mastercard",
-  "requested_date": "2026-12-23"
+  "requested_date": "2026-12-24"
 }
