@@ -1,5 +1,5 @@
 {
-  "curDate": "2026-12-24",
+  "curDate": "2026-12-25",
   "exchangeRateJson": [
     {
       "baseCur": "AFN",
@@ -498,7 +498,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 17.6817976,
+      "rateData": 17.5286621,
       "transCur": "AED"
     },
     {
@@ -1243,7 +1243,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.9730156,
+      "rateData": 0.9645886,
       "transCur": "AFN"
     },
     {
@@ -1988,7 +1988,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.7804006,
+      "rateData": 0.7736418,
       "transCur": "ALL"
     },
     {
@@ -2733,7 +2733,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1840296,
+      "rateData": 0.1824358,
       "transCur": "AMD"
     },
     {
@@ -3478,7 +3478,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0703980,
+      "rateData": 0.0697883,
       "transCur": "AOA"
     },
     {
@@ -4223,7 +4223,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0415664,
+      "rateData": 0.0412064,
       "transCur": "ARS"
     },
     {
@@ -4968,7 +4968,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 42.4507878,
+      "rateData": 42.0831372,
       "transCur": "AUD"
     },
     {
@@ -5713,7 +5713,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 36.2733682,
+      "rateData": 35.9592179,
       "transCur": "AWG"
     },
     {
@@ -6458,7 +6458,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 38.1937229,
+      "rateData": 37.8629412,
       "transCur": "AZN"
     },
     {
@@ -7203,7 +7203,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 35.5847535,
+      "rateData": 35.2765670,
       "transCur": "BAM"
     },
     {
@@ -7948,7 +7948,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 32.7925904,
+      "rateData": 32.5085859,
       "transCur": "BBD"
     },
     {
@@ -8693,7 +8693,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.5219399,
+      "rateData": 0.5174196,
       "transCur": "BDT"
     },
     {
@@ -9438,7 +9438,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 172.6476521,
+      "rateData": 171.1524144,
       "transCur": "BHD"
     },
     {
@@ -10183,7 +10183,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0216222,
+      "rateData": 0.0214349,
       "transCur": "BIF"
     },
     {
@@ -10928,7 +10928,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 64.9293290,
+      "rateData": 64.3670000,
       "transCur": "BMD"
     },
     {
@@ -11673,7 +11673,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 50.0418721,
+      "rateData": 49.6084778,
       "transCur": "BND"
     },
     {
@@ -12418,7 +12418,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 5.5590179,
+      "rateData": 5.5108733,
       "transCur": "BOB"
     },
     {
@@ -13163,7 +13163,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 11.5071917,
+      "rateData": 11.4075321,
       "transCur": "BRL"
     },
     {
@@ -13908,7 +13908,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 64.9293290,
+      "rateData": 64.3670000,
       "transCur": "BSD"
     },
     {
@@ -14653,7 +14653,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.6986907,
+      "rateData": 0.6926396,
       "transCur": "BTN"
     },
     {
@@ -15398,7 +15398,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 4.5027401,
+      "rateData": 4.4637436,
       "transCur": "BWP"
     },
     {
@@ -16143,7 +16143,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 21.5934447,
+      "rateData": 21.4064319,
       "transCur": "BYN"
     },
     {
@@ -16888,7 +16888,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 32.4646645,
+      "rateData": 32.1835000,
       "transCur": "BZD"
     },
     {
@@ -17633,7 +17633,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 45.3829098,
+      "rateData": 44.9898651,
       "transCur": "CAD"
     },
     {
@@ -18378,7 +18378,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0280258,
+      "rateData": 0.0277831,
       "transCur": "CDF"
     },
     {
@@ -19123,7 +19123,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 75.4202916,
+      "rateData": 74.7671042,
       "transCur": "CHF"
     },
     {
@@ -19868,7 +19868,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0642515,
+      "rateData": 0.0636950,
       "transCur": "CLP"
     },
     {
@@ -20613,7 +20613,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 9.7225793,
+      "rateData": 9.6383756,
       "transCur": "CNY"
     },
     {
@@ -21358,7 +21358,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0188152,
+      "rateData": 0.0186522,
       "transCur": "COP"
     },
     {
@@ -22103,7 +22103,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1471486,
+      "rateData": 0.1458742,
       "transCur": "CRC"
     },
     {
@@ -22848,7 +22848,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.7053887,
+      "rateData": 2.6819583,
       "transCur": "CUP"
     },
     {
@@ -23593,7 +23593,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.6311861,
+      "rateData": 0.6257196,
       "transCur": "CVE"
     },
     {
@@ -24338,7 +24338,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.8445338,
+      "rateData": 2.8198984,
       "transCur": "CZK"
     },
     {
@@ -25083,7 +25083,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.3660052,
+      "rateData": 0.3628354,
       "transCur": "DJF"
     },
     {
@@ -25828,7 +25828,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 9.3103327,
+      "rateData": 9.2296993,
       "transCur": "DKK"
     },
     {
@@ -26573,7 +26573,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.0688376,
+      "rateData": 1.0595808,
       "transCur": "DOP"
     },
     {
@@ -27318,7 +27318,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4642637,
+      "rateData": 0.4602428,
       "transCur": "DZD"
     },
     {
@@ -28063,7 +28063,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.2058719,
+      "rateData": 1.1954283,
       "transCur": "EGP"
     },
     {
@@ -28808,7 +28808,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4055472,
+      "rateData": 0.4020349,
       "transCur": "ETB"
     },
     {
@@ -29553,7 +29553,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 69.5977364,
+      "rateData": 68.9949760,
       "transCur": "EUR"
     },
     {
@@ -30298,7 +30298,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 28.3806096,
+      "rateData": 28.1348156,
       "transCur": "FJD"
     },
     {
@@ -31043,7 +31043,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 83.2913161,
+      "rateData": 82.5699607,
       "transCur": "FKP"
     },
     {
@@ -31788,7 +31788,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 83.2913161,
+      "rateData": 82.5699607,
       "transCur": "GBP"
     },
     {
@@ -32533,7 +32533,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 25.4325613,
+      "rateData": 25.2122993,
       "transCur": "GEL"
     },
     {
@@ -33278,7 +33278,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 5.4334167,
+      "rateData": 5.3863598,
       "transCur": "GHS"
     },
     {
@@ -34023,7 +34023,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 83.2913161,
+      "rateData": 82.5699607,
       "transCur": "GIP"
     },
     {
@@ -34768,7 +34768,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.8943434,
+      "rateData": 0.8865978,
       "transCur": "GMD"
     },
     {
@@ -35513,7 +35513,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0072600,
+      "rateData": 0.0071972,
       "transCur": "GNF"
     },
     {
@@ -36258,7 +36258,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 8.4952674,
+      "rateData": 8.4216931,
       "transCur": "GTQ"
     },
     {
@@ -37003,7 +37003,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.3102634,
+      "rateData": 0.3075764,
       "transCur": "GYD"
     },
     {
@@ -37748,7 +37748,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 8.2874046,
+      "rateData": 8.2156305,
       "transCur": "HKD"
     },
     {
@@ -38493,7 +38493,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.4226322,
+      "rateData": 2.4016507,
       "transCur": "HNL"
     },
     {
@@ -39238,7 +39238,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4930176,
+      "rateData": 0.4887477,
       "transCur": "HTG"
     },
     {
@@ -39983,7 +39983,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1905930,
+      "rateData": 0.1889424,
       "transCur": "HUF"
     },
     {
@@ -40728,7 +40728,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0035288,
+      "rateData": 0.0034982,
       "transCur": "IDR"
     },
     {
@@ -41473,7 +41473,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 19.7473628,
+      "rateData": 19.5763382,
       "transCur": "ILS"
     },
     {
@@ -42218,7 +42218,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.6998286,
+      "rateData": 0.6937677,
       "transCur": "INR"
     },
     {
@@ -42963,7 +42963,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0429996,
+      "rateData": 0.0426272,
       "transCur": "IQD"
     },
     {
@@ -43708,7 +43708,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.5105310,
+      "rateData": 0.5061095,
       "transCur": "ISK"
     },
     {
@@ -44453,7 +44453,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4106357,
+      "rateData": 0.4070793,
       "transCur": "JMD"
     },
     {
@@ -45198,7 +45198,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 91.6979506,
+      "rateData": 90.9037885,
       "transCur": "JOD"
     },
     {
@@ -45943,7 +45943,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4018650,
+      "rateData": 0.3983846,
       "transCur": "JPY"
     },
     {
@@ -46688,7 +46688,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.5000909,
+      "rateData": 0.4957598,
       "transCur": "KES"
     },
     {
@@ -47433,7 +47433,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.7424737,
+      "rateData": 0.7360435,
       "transCur": "KGS"
     },
     {
@@ -48178,7 +48178,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0159271,
+      "rateData": 0.0157892,
       "transCur": "KHR"
     },
     {
@@ -48923,7 +48923,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1413012,
+      "rateData": 0.1400775,
       "transCur": "KMF"
     },
     {
@@ -49668,7 +49668,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0487388,
+      "rateData": 0.0483167,
       "transCur": "KRW"
     },
     {
@@ -50413,7 +50413,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 209.4156717,
+      "rateData": 207.6019997,
       "transCur": "KWD"
     },
     {
@@ -51158,7 +51158,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 77.9152260,
+      "rateData": 77.2404309,
       "transCur": "KYD"
     },
     {
@@ -51903,7 +51903,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1420120,
+      "rateData": 0.1407821,
       "transCur": "KZT"
     },
     {
@@ -52648,7 +52648,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0028878,
+      "rateData": 0.0028628,
       "transCur": "LAK"
     },
     {
@@ -53393,7 +53393,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0007255,
+      "rateData": 0.0007192,
       "transCur": "LBP"
     },
     {
@@ -54138,7 +54138,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1948659,
+      "rateData": 0.1931783,
       "transCur": "LKR"
     },
     {
@@ -54883,7 +54883,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4039341,
+      "rateData": 0.4004357,
       "transCur": "LRD"
     },
     {
@@ -55628,7 +55628,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 3.6698994,
+      "rateData": 3.6381158,
       "transCur": "LSL"
     },
     {
@@ -56373,7 +56373,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 9.9634314,
+      "rateData": 9.8771418,
       "transCur": "LYD"
     },
     {
@@ -57118,7 +57118,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 6.3087796,
+      "rateData": 6.2541416,
       "transCur": "MAD"
     },
     {
@@ -57863,7 +57863,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 3.4669639,
+      "rateData": 3.4369378,
       "transCur": "MDL"
     },
     {
@@ -58608,7 +58608,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0140201,
+      "rateData": 0.0138987,
       "transCur": "MGA"
     },
     {
@@ -59353,7 +59353,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.1293118,
+      "rateData": 1.1195312,
       "transCur": "MKD"
     },
     {
@@ -60098,7 +60098,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0177403,
+      "rateData": 0.0175866,
       "transCur": "MMK"
     },
     {
@@ -60843,7 +60843,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0179495,
+      "rateData": 0.0177940,
       "transCur": "MNT"
     },
     {
@@ -61588,7 +61588,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 8.0427758,
+      "rateData": 7.9731203,
       "transCur": "MOP"
     },
     {
@@ -62333,7 +62333,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.6271422,
+      "rateData": 1.6130501,
       "transCur": "MRU"
     },
     {
@@ -63078,7 +63078,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.3587379,
+      "rateData": 1.3469704,
       "transCur": "MUR"
     },
     {
@@ -63823,7 +63823,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 4.2107217,
+      "rateData": 4.1742542,
       "transCur": "MVR"
     },
     {
@@ -64568,7 +64568,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0375007,
+      "rateData": 0.0371759,
       "transCur": "MWK"
     },
     {
@@ -65313,7 +65313,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 3.2738192,
+      "rateData": 3.2454659,
       "transCur": "MXN"
     },
     {
@@ -66058,7 +66058,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 15.6682744,
+      "rateData": 15.5325772,
       "transCur": "MYR"
     },
     {
@@ -66803,7 +66803,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.0160896,
+      "rateData": 1.0072896,
       "transCur": "MZN"
     },
     {
@@ -67548,7 +67548,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 3.6698994,
+      "rateData": 3.6381158,
       "transCur": "NAD"
     },
     {
@@ -68293,7 +68293,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0464056,
+      "rateData": 0.0460037,
       "transCur": "NGN"
     },
     {
@@ -69038,7 +69038,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.7759663,
+      "rateData": 1.7605853,
       "transCur": "NIO"
     },
     {
@@ -69783,7 +69783,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 6.6018657,
+      "rateData": 6.5446893,
       "transCur": "NOK"
     },
     {
@@ -70528,7 +70528,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.4373929,
+      "rateData": 0.4336048,
       "transCur": "NPR"
     },
     {
@@ -71273,7 +71273,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 35.0877928,
+      "rateData": 34.7839104,
       "transCur": "NZD"
     },
     {
@@ -72018,7 +72018,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 168.7045730,
+      "rateData": 167.2434848,
       "transCur": "OMR"
     },
     {
@@ -72763,7 +72763,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 64.9293290,
+      "rateData": 64.3670000,
       "transCur": "PAB"
     },
     {
@@ -73508,7 +73508,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 18.6701927,
+      "rateData": 18.5084970,
       "transCur": "PEN"
     },
     {
@@ -74253,7 +74253,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 14.3558745,
+      "rateData": 14.2315435,
       "transCur": "PGK"
     },
     {
@@ -74503,747 +74503,747 @@
     },
     {
       "baseCur": "AED",
-      "rateData": 0.0578707,
+      "rateData": 0.0574810,
       "transCur": "PHP"
     },
     {
       "baseCur": "AFN",
-      "rateData": 1.0511199,
+      "rateData": 1.0440429,
       "transCur": "PHP"
     },
     {
       "baseCur": "ALL",
-      "rateData": 1.3261469,
+      "rateData": 1.3172182,
       "transCur": "PHP"
     },
     {
       "baseCur": "AMD",
-      "rateData": 5.5575621,
+      "rateData": 5.5201439,
       "transCur": "PHP"
     },
     {
       "baseCur": "AOA",
-      "rateData": 14.5776862,
+      "rateData": 14.4795371,
       "transCur": "PHP"
     },
     {
       "baseCur": "ARS",
-      "rateData": 25.6912413,
+      "rateData": 25.5182664,
       "transCur": "PHP"
     },
     {
       "baseCur": "AUD",
-      "rateData": 0.0242672,
+      "rateData": 0.0241038,
       "transCur": "PHP"
     },
     {
       "baseCur": "AWG",
-      "rateData": 0.0281958,
+      "rateData": 0.0280059,
       "transCur": "PHP"
     },
     {
       "baseCur": "AZN",
-      "rateData": 0.0267781,
+      "rateData": 0.0265978,
       "transCur": "PHP"
     },
     {
       "baseCur": "BAM",
-      "rateData": 0.0288815,
+      "rateData": 0.0286870,
       "transCur": "PHP"
     },
     {
       "baseCur": "BBD",
-      "rateData": 0.0311886,
+      "rateData": 0.0309786,
       "transCur": "PHP"
     },
     {
       "baseCur": "BDT",
-      "rateData": 1.9752800,
+      "rateData": 1.9619808,
       "transCur": "PHP"
     },
     {
       "baseCur": "BHD",
-      "rateData": 0.0059391,
+      "rateData": 0.0058991,
       "transCur": "PHP"
     },
     {
       "baseCur": "BIF",
-      "rateData": 47.4338121,
+      "rateData": 47.1144482,
       "transCur": "PHP"
     },
     {
       "baseCur": "BMD",
-      "rateData": 0.0157518,
+      "rateData": 0.0156458,
       "transCur": "PHP"
     },
     {
       "baseCur": "BND",
-      "rateData": 0.0205136,
+      "rateData": 0.0203755,
       "transCur": "PHP"
     },
     {
       "baseCur": "BOB",
-      "rateData": 0.1839814,
+      "rateData": 0.1827427,
       "transCur": "PHP"
     },
     {
       "baseCur": "BRL",
-      "rateData": 0.0890939,
+      "rateData": 0.0884941,
       "transCur": "PHP"
     },
     {
       "baseCur": "BSD",
-      "rateData": 0.0157518,
+      "rateData": 0.0156458,
       "transCur": "PHP"
     },
     {
       "baseCur": "BTN",
-      "rateData": 1.4639755,
+      "rateData": 1.4541188,
       "transCur": "PHP"
     },
     {
       "baseCur": "BWP",
-      "rateData": 0.2277321,
+      "rateData": 0.2261989,
       "transCur": "PHP"
     },
     {
       "baseCur": "BYN",
-      "rateData": 0.0473642,
+      "rateData": 0.0470453,
       "transCur": "PHP"
     },
     {
       "baseCur": "BZD",
-      "rateData": 0.0315037,
+      "rateData": 0.0312916,
       "transCur": "PHP"
     },
     {
       "baseCur": "CAD",
-      "rateData": 0.0226559,
+      "rateData": 0.0225033,
       "transCur": "PHP"
     },
     {
       "baseCur": "CDF",
-      "rateData": 36.6030152,
+      "rateData": 36.3565732,
       "transCur": "PHP"
     },
     {
       "baseCur": "CHF",
-      "rateData": 0.0136537,
+      "rateData": 0.0135618,
       "transCur": "PHP"
     },
     {
       "baseCur": "CLP",
-      "rateData": 16.0465508,
+      "rateData": 15.9385121,
       "transCur": "PHP"
     },
     {
       "baseCur": "CNY",
-      "rateData": 0.1052033,
+      "rateData": 0.1044950,
       "transCur": "PHP"
     },
     {
       "baseCur": "COP",
-      "rateData": 54.3580040,
+      "rateData": 53.9920207,
       "transCur": "PHP"
     },
     {
       "baseCur": "CRC",
-      "rateData": 7.1002967,
+      "rateData": 7.0524916,
       "transCur": "PHP"
     },
     {
       "baseCur": "CUP",
-      "rateData": 0.3780440,
+      "rateData": 0.3754987,
       "transCur": "PHP"
     },
     {
       "baseCur": "CVE",
-      "rateData": 1.6282691,
+      "rateData": 1.6173063,
       "transCur": "PHP"
     },
     {
       "baseCur": "CZK",
-      "rateData": 0.3619456,
+      "rateData": 0.3595087,
       "transCur": "PHP"
     },
     {
       "baseCur": "DJF",
-      "rateData": 2.8006761,
+      "rateData": 2.7818196,
       "transCur": "PHP"
     },
     {
       "baseCur": "DKK",
-      "rateData": 0.1103731,
+      "rateData": 0.1096300,
       "transCur": "PHP"
     },
     {
       "baseCur": "DOP",
-      "rateData": 0.9573650,
+      "rateData": 0.9509192,
       "transCur": "PHP"
     },
     {
       "baseCur": "DZD",
-      "rateData": 2.2091407,
+      "rateData": 2.1942669,
       "transCur": "PHP"
     },
     {
       "baseCur": "EGP",
-      "rateData": 0.8481465,
+      "rateData": 0.8424360,
       "transCur": "PHP"
     },
     {
       "baseCur": "ETB",
-      "rateData": 2.5628234,
+      "rateData": 2.5455683,
       "transCur": "PHP"
     },
     {
       "baseCur": "EUR",
-      "rateData": 0.0147669,
+      "rateData": 0.0146674,
       "transCur": "PHP"
     },
     {
       "baseCur": "FJD",
-      "rateData": 0.0360536,
+      "rateData": 0.0358109,
       "transCur": "PHP"
     },
     {
       "baseCur": "FKP",
-      "rateData": 0.0123679,
+      "rateData": 0.0122847,
       "transCur": "PHP"
     },
     {
       "baseCur": "GBP",
-      "rateData": 0.0123679,
+      "rateData": 0.0122847,
       "transCur": "PHP"
     },
     {
       "baseCur": "GEL",
-      "rateData": 0.0402459,
+      "rateData": 0.0399750,
       "transCur": "PHP"
     },
     {
       "baseCur": "GHS",
-      "rateData": 0.1888645,
+      "rateData": 0.1875929,
       "transCur": "PHP"
     },
     {
       "baseCur": "GIP",
-      "rateData": 0.0123679,
+      "rateData": 0.0122847,
       "transCur": "PHP"
     },
     {
       "baseCur": "GMD",
-      "rateData": 1.1435831,
+      "rateData": 1.1358836,
       "transCur": "PHP"
     },
     {
       "baseCur": "GNF",
-      "rateData": 140.8746641,
+      "rateData": 139.9261785,
       "transCur": "PHP"
     },
     {
       "baseCur": "GTQ",
-      "rateData": 0.1207693,
+      "rateData": 0.1199562,
       "transCur": "PHP"
     },
     {
       "baseCur": "GYD",
-      "rateData": 3.3056545,
+      "rateData": 3.2833981,
       "transCur": "PHP"
     },
     {
       "baseCur": "HKD",
-      "rateData": 0.1234897,
+      "rateData": 0.1226582,
       "transCur": "PHP"
     },
     {
       "baseCur": "HNL",
-      "rateData": 0.4235204,
+      "rateData": 0.4206689,
       "transCur": "PHP"
     },
     {
       "baseCur": "HTG",
-      "rateData": 2.0744819,
+      "rateData": 2.0605147,
       "transCur": "PHP"
     },
     {
       "baseCur": "HUF",
-      "rateData": 5.4252467,
+      "rateData": 5.3887194,
       "transCur": "PHP"
     },
     {
       "baseCur": "IDR",
-      "rateData": 290.6213376,
+      "rateData": 288.6646327,
       "transCur": "PHP"
     },
     {
       "baseCur": "ILS",
-      "rateData": 0.0522646,
+      "rateData": 0.0519127,
       "transCur": "PHP"
     },
     {
       "baseCur": "INR",
-      "rateData": 1.4650781,
+      "rateData": 1.4552140,
       "transCur": "PHP"
     },
     {
       "baseCur": "IQD",
-      "rateData": 23.7852694,
+      "rateData": 23.6251271,
       "transCur": "PHP"
     },
     {
       "baseCur": "ISK",
-      "rateData": 2.0033182,
+      "rateData": 1.9898302,
       "transCur": "PHP"
     },
     {
       "baseCur": "JMD",
-      "rateData": 2.4919108,
+      "rateData": 2.4751332,
       "transCur": "PHP"
     },
     {
       "baseCur": "JOD",
-      "rateData": 0.0111826,
+      "rateData": 0.0111073,
       "transCur": "PHP"
     },
     {
       "baseCur": "JPY",
-      "rateData": 2.5527422,
+      "rateData": 2.5355550,
       "transCur": "PHP"
     },
     {
       "baseCur": "KES",
-      "rateData": 2.0471863,
+      "rateData": 2.0334030,
       "transCur": "PHP"
     },
     {
       "baseCur": "KGS",
-      "rateData": 1.3774979,
+      "rateData": 1.3682234,
       "transCur": "PHP"
     },
     {
       "baseCur": "KHR",
-      "rateData": 64.3948887,
+      "rateData": 63.9613287,
       "transCur": "PHP"
     },
     {
       "baseCur": "KMF",
-      "rateData": 7.2648247,
+      "rateData": 7.2159119,
       "transCur": "PHP"
     },
     {
       "baseCur": "KRW",
-      "rateData": 20.9949577,
+      "rateData": 20.8536022,
       "transCur": "PHP"
     },
     {
       "baseCur": "KWD",
-      "rateData": 0.0048854,
+      "rateData": 0.0048525,
       "transCur": "PHP"
     },
     {
       "baseCur": "KYD",
-      "rateData": 0.0131265,
+      "rateData": 0.0130381,
       "transCur": "PHP"
     },
     {
       "baseCur": "KZT",
-      "rateData": 7.2171753,
+      "rateData": 7.1685833,
       "transCur": "PHP"
     },
     {
       "baseCur": "LAK",
-      "rateData": 358.5117421,
+      "rateData": 356.0979426,
       "transCur": "PHP"
     },
     {
       "baseCur": "LBP",
-      "rateData": 1409.7891442,
+      "rateData": 1400.2972698,
       "transCur": "PHP"
     },
     {
       "baseCur": "LKR",
-      "rateData": 5.2595374,
+      "rateData": 5.2241258,
       "transCur": "PHP"
     },
     {
       "baseCur": "LRD",
-      "rateData": 2.5401029,
+      "rateData": 2.5230009,
       "transCur": "PHP"
     },
     {
       "baseCur": "LSL",
-      "rateData": 0.2805402,
+      "rateData": 0.2786513,
       "transCur": "PHP"
     },
     {
       "baseCur": "LYD",
-      "rateData": 0.1029388,
+      "rateData": 0.1022457,
       "transCur": "PHP"
     },
     {
       "baseCur": "MAD",
-      "rateData": 0.1622423,
+      "rateData": 0.1611500,
       "transCur": "PHP"
     },
     {
       "baseCur": "MDL",
-      "rateData": 0.2960052,
+      "rateData": 0.2940122,
       "transCur": "PHP"
     },
     {
       "baseCur": "MGA",
-      "rateData": 73.1539228,
+      "rateData": 72.6613897,
       "transCur": "PHP"
     },
     {
       "baseCur": "MKD",
-      "rateData": 0.9056454,
+      "rateData": 0.8995478,
       "transCur": "PHP"
     },
     {
       "baseCur": "MMK",
-      "rateData": 57.6517125,
+      "rateData": 57.2635532,
       "transCur": "PHP"
     },
     {
       "baseCur": "MNT",
-      "rateData": 57.1738011,
+      "rateData": 56.7888594,
       "transCur": "PHP"
     },
     {
       "baseCur": "MOP",
-      "rateData": 0.1273851,
+      "rateData": 0.1265274,
       "transCur": "PHP"
     },
     {
       "baseCur": "MRU",
-      "rateData": 0.6303221,
+      "rateData": 0.6260783,
       "transCur": "PHP"
     },
     {
       "baseCur": "MUR",
-      "rateData": 0.7587485,
+      "rateData": 0.7536400,
       "transCur": "PHP"
     },
     {
       "baseCur": "MVR",
-      "rateData": 0.2428933,
+      "rateData": 0.2412579,
       "transCur": "PHP"
     },
     {
       "baseCur": "MWK",
-      "rateData": 27.3439831,
+      "rateData": 27.1598806,
       "transCur": "PHP"
     },
     {
       "baseCur": "MXN",
-      "rateData": 0.3135749,
+      "rateData": 0.3114637,
       "transCur": "PHP"
     },
     {
       "baseCur": "MYR",
-      "rateData": 0.0657639,
+      "rateData": 0.0653211,
       "transCur": "PHP"
     },
     {
       "baseCur": "MZN",
-      "rateData": 1.0099890,
+      "rateData": 1.0031889,
       "transCur": "PHP"
     },
     {
       "baseCur": "NAD",
-      "rateData": 0.2807008,
+      "rateData": 0.2788109,
       "transCur": "PHP"
     },
     {
       "baseCur": "NGN",
-      "rateData": 22.0394936,
+      "rateData": 21.8911054,
       "transCur": "PHP"
     },
     {
       "baseCur": "NIO",
-      "rateData": 0.5771472,
+      "rateData": 0.5732614,
       "transCur": "PHP"
     },
     {
       "baseCur": "NOK",
-      "rateData": 0.1584446,
+      "rateData": 0.1573778,
       "transCur": "PHP"
     },
     {
       "baseCur": "NPR",
-      "rateData": 2.3441249,
+      "rateData": 2.3283423,
       "transCur": "PHP"
     },
     {
       "baseCur": "NZD",
-      "rateData": 0.0293658,
+      "rateData": 0.0291681,
       "transCur": "PHP"
     },
     {
       "baseCur": "OMR",
-      "rateData": 0.0060665,
+      "rateData": 0.0060257,
       "transCur": "PHP"
     },
     {
       "baseCur": "PAB",
-      "rateData": 0.0157518,
+      "rateData": 0.0156458,
       "transCur": "PHP"
     },
     {
       "baseCur": "PEN",
-      "rateData": 0.0550842,
+      "rateData": 0.0547133,
       "transCur": "PHP"
     },
     {
       "baseCur": "PGK",
-      "rateData": 0.0712430,
+      "rateData": 0.0707634,
       "transCur": "PHP"
     },
     {
       "baseCur": "PKR",
-      "rateData": 4.3641651,
+      "rateData": 4.3347819,
       "transCur": "PHP"
     },
     {
       "baseCur": "PLN",
-      "rateData": 0.0655402,
+      "rateData": 0.0650990,
       "transCur": "PHP"
     },
     {
       "baseCur": "PYG",
-      "rateData": 97.7401301,
+      "rateData": 97.0820621,
       "transCur": "PHP"
     },
     {
       "baseCur": "QAR",
-      "rateData": 0.0573367,
+      "rateData": 0.0569506,
       "transCur": "PHP"
     },
     {
       "baseCur": "RON",
-      "rateData": 0.0790238,
+      "rateData": 0.0784917,
       "transCur": "PHP"
     },
     {
       "baseCur": "RSD",
-      "rateData": 1.7351908,
+      "rateData": 1.7235081,
       "transCur": "PHP"
     },
     {
       "baseCur": "RUB",
-      "rateData": 1.3055041,
+      "rateData": 1.2967144,
       "transCur": "PHP"
     },
     {
       "baseCur": "RWF",
-      "rateData": 23.4340035,
+      "rateData": 23.2762262,
       "transCur": "PHP"
     },
     {
       "baseCur": "SAR",
-      "rateData": 0.0591229,
+      "rateData": 0.0587249,
       "transCur": "PHP"
     },
     {
       "baseCur": "SBD",
-      "rateData": 0.1277645,
+      "rateData": 0.1269043,
       "transCur": "PHP"
     },
     {
       "baseCur": "SCR",
-      "rateData": 0.2282472,
+      "rateData": 0.2267105,
       "transCur": "PHP"
     },
     {
       "baseCur": "SDG",
-      "rateData": 7.0509272,
+      "rateData": 7.0034545,
       "transCur": "PHP"
     },
     {
       "baseCur": "SEK",
-      "rateData": 0.1661551,
+      "rateData": 0.1650364,
       "transCur": "PHP"
     },
     {
       "baseCur": "SGD",
-      "rateData": 0.0205136,
+      "rateData": 0.0203755,
       "transCur": "PHP"
     },
     {
       "baseCur": "SHP",
-      "rateData": 0.0123679,
+      "rateData": 0.0122847,
       "transCur": "PHP"
     },
     {
       "baseCur": "SLE",
-      "rateData": 0.3714314,
+      "rateData": 0.3689306,
       "transCur": "PHP"
     },
     {
       "baseCur": "SOS",
-      "rateData": 9.0165766,
+      "rateData": 8.9558695,
       "transCur": "PHP"
     },
     {
       "baseCur": "SRD",
-      "rateData": 0.5892020,
+      "rateData": 0.5852350,
       "transCur": "PHP"
     },
     {
       "baseCur": "SSP",
-      "rateData": 95.4228861,
+      "rateData": 94.7804198,
       "transCur": "PHP"
     },
     {
       "baseCur": "STN",
-      "rateData": 0.3646583,
+      "rateData": 0.3622032,
       "transCur": "PHP"
     },
     {
       "baseCur": "SVC",
-      "rateData": 0.1378285,
+      "rateData": 0.1369006,
       "transCur": "PHP"
     },
     {
       "baseCur": "SZL",
-      "rateData": 0.2805465,
+      "rateData": 0.2786576,
       "transCur": "PHP"
     },
     {
       "baseCur": "THB",
-      "rateData": 0.5379251,
+      "rateData": 0.5343034,
       "transCur": "PHP"
     },
     {
       "baseCur": "TJS",
-      "rateData": 0.1458006,
+      "rateData": 0.1448189,
       "transCur": "PHP"
     },
     {
       "baseCur": "TMT",
-      "rateData": 0.0552102,
+      "rateData": 0.0548385,
       "transCur": "PHP"
     },
     {
       "baseCur": "TND",
-      "rateData": 0.0487204,
+      "rateData": 0.0483924,
       "transCur": "PHP"
     },
     {
       "baseCur": "TOP",
-      "rateData": 0.0381071,
+      "rateData": 0.0378505,
       "transCur": "PHP"
     },
     {
       "baseCur": "TRY",
-      "rateData": 0.8194451,
+      "rateData": 0.8139279,
       "transCur": "PHP"
     },
     {
       "baseCur": "TTD",
-      "rateData": 0.1065360,
+      "rateData": 0.1058187,
       "transCur": "PHP"
     },
     {
       "baseCur": "TWD",
-      "rateData": 0.5201098,
+      "rateData": 0.5166080,
       "transCur": "PHP"
     },
     {
       "baseCur": "TZS",
-      "rateData": 44.6564494,
+      "rateData": 44.3557850,
       "transCur": "PHP"
     },
     {
       "baseCur": "UAH",
-      "rateData": 0.7081347,
+      "rateData": 0.7033670,
       "transCur": "PHP"
     },
     {
       "baseCur": "UGX",
-      "rateData": 68.2500712,
+      "rateData": 67.7905549,
       "transCur": "PHP"
     },
     {
       "baseCur": "USD",
-      "rateData": 0.0157518,
+      "rateData": 0.0156458,
       "transCur": "PHP"
     },
     {
       "baseCur": "UYU",
-      "rateData": 0.6535436,
+      "rateData": 0.6491434,
       "transCur": "PHP"
     },
     {
       "baseCur": "UZS",
-      "rateData": 190.6953255,
+      "rateData": 189.4114058,
       "transCur": "PHP"
     },
     {
       "baseCur": "VES",
-      "rateData": 14.9519968,
+      "rateData": 14.8513275,
       "transCur": "PHP"
     },
     {
       "baseCur": "VND",
-      "rateData": 409.9414802,
+      "rateData": 407.1814128,
       "transCur": "PHP"
     },
     {
       "baseCur": "VUV",
-      "rateData": 1.9137061,
+      "rateData": 1.9008214,
       "transCur": "PHP"
     },
     {
       "baseCur": "WST",
-      "rateData": 0.0441495,
+      "rateData": 0.0438522,
       "transCur": "PHP"
     },
     {
       "baseCur": "XAF",
-      "rateData": 9.6864330,
+      "rateData": 9.6212158,
       "transCur": "PHP"
     },
     {
       "baseCur": "XCD",
-      "rateData": 0.0423441,
+      "rateData": 0.0420590,
       "transCur": "PHP"
     },
     {
       "baseCur": "XCG",
-      "rateData": 0.0281958,
+      "rateData": 0.0280059,
       "transCur": "PHP"
     },
     {
       "baseCur": "XOF",
-      "rateData": 9.6864330,
+      "rateData": 9.6212158,
       "transCur": "PHP"
     },
     {
       "baseCur": "XPF",
-      "rateData": 1.7621559,
+      "rateData": 1.7502916,
       "transCur": "PHP"
     },
     {
       "baseCur": "YER",
-      "rateData": 24.5508085,
+      "rateData": 24.3855120,
       "transCur": "PHP"
     },
     {
       "baseCur": "ZAR",
-      "rateData": 0.2807008,
+      "rateData": 0.2788109,
       "transCur": "PHP"
     },
     {
       "baseCur": "ZMW",
-      "rateData": 0.3583999,
+      "rateData": 0.3559869,
       "transCur": "PHP"
     },
     {
       "baseCur": "ZWG",
-      "rateData": 0.4442206,
+      "rateData": 0.4412298,
       "transCur": "PHP"
     },
     {
@@ -75748,7 +75748,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.2351043,
+      "rateData": 0.2330682,
       "transCur": "PKR"
     },
     {
@@ -76493,7 +76493,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 15.7328154,
+      "rateData": 15.5965592,
       "transCur": "PLN"
     },
     {
@@ -77238,7 +77238,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0105289,
+      "rateData": 0.0104377,
       "transCur": "PYG"
     },
     {
@@ -77983,7 +77983,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 17.8377277,
+      "rateData": 17.6832418,
       "transCur": "QAR"
     },
     {
@@ -78728,7 +78728,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 13.0173678,
+      "rateData": 12.9046292,
       "transCur": "RON"
     },
     {
@@ -79473,7 +79473,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.5909544,
+      "rateData": 0.5858363,
       "transCur": "RSD"
     },
     {
@@ -80218,7 +80218,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.7924618,
+      "rateData": 0.7855986,
       "transCur": "RUB"
     },
     {
@@ -80963,7 +80963,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0442599,
+      "rateData": 0.0438766,
       "transCur": "RWF"
     },
     {
@@ -81708,7 +81708,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 17.3135643,
+      "rateData": 17.1636179,
       "transCur": "SAR"
     },
     {
@@ -82453,7 +82453,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 8.0317580,
+      "rateData": 7.9621979,
       "transCur": "SBD"
     },
     {
@@ -83198,7 +83198,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 4.4809132,
+      "rateData": 4.4421057,
       "transCur": "SCR"
     },
     {
@@ -83943,7 +83943,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1457780,
+      "rateData": 0.1445154,
       "transCur": "SDG"
     },
     {
@@ -84688,7 +84688,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 6.1995101,
+      "rateData": 6.1458184,
       "transCur": "SEK"
     },
     {
@@ -85433,7 +85433,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 50.0418721,
+      "rateData": 49.6084778,
       "transCur": "SGD"
     },
     {
@@ -86178,7 +86178,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 83.2913161,
+      "rateData": 82.5699607,
       "transCur": "SHP"
     },
     {
@@ -86923,7 +86923,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.7535529,
+      "rateData": 2.7297054,
       "transCur": "SLE"
     },
     {
@@ -87668,7 +87668,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1137942,
+      "rateData": 0.1128087,
       "transCur": "SOS"
     },
     {
@@ -88413,7 +88413,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.7406997,
+      "rateData": 1.7256242,
       "transCur": "SRD"
     },
     {
@@ -89158,7 +89158,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0107460,
+      "rateData": 0.0106530,
       "transCur": "SSP"
     },
     {
@@ -89903,7 +89903,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.8125607,
+      "rateData": 2.7882022,
       "transCur": "STN"
     },
     {
@@ -90648,7 +90648,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 7.4204947,
+      "rateData": 7.3562286,
       "transCur": "SVC"
     },
     {
@@ -91393,7 +91393,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 3.6698994,
+      "rateData": 3.6381158,
       "transCur": "SZL"
     },
     {
@@ -92138,7 +92138,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.9164501,
+      "rateData": 1.8998524,
       "transCur": "THB"
     },
     {
@@ -92883,7 +92883,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 7.0147610,
+      "rateData": 6.9540087,
       "transCur": "TJS"
     },
     {
@@ -93628,7 +93628,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 18.5777765,
+      "rateData": 18.4168813,
       "transCur": "TMT"
     },
     {
@@ -94373,7 +94373,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 21.0672709,
+      "rateData": 20.8848151,
       "transCur": "TND"
     },
     {
@@ -95118,7 +95118,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 27.0106003,
+      "rateData": 26.7766715,
       "transCur": "TOP"
     },
     {
@@ -95863,7 +95863,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.2713865,
+      "rateData": 1.2603755,
       "transCur": "TRY"
     },
     {
@@ -96608,7 +96608,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 9.6001019,
+      "rateData": 9.5169589,
       "transCur": "TTD"
     },
     {
@@ -97353,7 +97353,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.9704813,
+      "rateData": 1.9534157,
       "transCur": "TWD"
     },
     {
@@ -98098,7 +98098,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0232305,
+      "rateData": 0.0230293,
       "transCur": "TZS"
     },
     {
@@ -98843,7 +98843,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.4442958,
+      "rateData": 1.4317873,
       "transCur": "UAH"
     },
     {
@@ -99588,7 +99588,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0150365,
+      "rateData": 0.0149062,
       "transCur": "UGX"
     },
     {
@@ -100333,7 +100333,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 64.9293290,
+      "rateData": 64.3670000,
       "transCur": "USD"
     },
     {
@@ -101078,7 +101078,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 1.5664494,
+      "rateData": 1.5528830,
       "transCur": "UYU"
     },
     {
@@ -101823,7 +101823,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0053633,
+      "rateData": 0.0053168,
       "transCur": "UZS"
     },
     {
@@ -102568,7 +102568,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0685741,
+      "rateData": 0.0679802,
       "transCur": "VES"
     },
     {
@@ -103313,7 +103313,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0025011,
+      "rateData": 0.0024795,
       "transCur": "VND"
     },
     {
@@ -104058,7 +104058,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.5347058,
+      "rateData": 0.5300749,
       "transCur": "VUV"
     },
     {
@@ -104803,7 +104803,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 23.2810603,
+      "rateData": 23.0794316,
       "transCur": "WST"
     },
     {
@@ -105548,7 +105548,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1061011,
+      "rateData": 0.1051822,
       "transCur": "XAF"
     },
     {
@@ -106293,7 +106293,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 24.1534592,
+      "rateData": 23.9442750,
       "transCur": "XCD"
     },
     {
@@ -107038,7 +107038,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 36.2733682,
+      "rateData": 35.9592179,
       "transCur": "XCG"
     },
     {
@@ -107783,7 +107783,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.1061011,
+      "rateData": 0.1051822,
       "transCur": "XOF"
     },
     {
@@ -108528,7 +108528,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.5832292,
+      "rateData": 0.5781781,
       "transCur": "XPF"
     },
     {
@@ -109273,7 +109273,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 0.0416588,
+      "rateData": 0.0412980,
       "transCur": "YER"
     },
     {
@@ -110018,7 +110018,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 3.6698994,
+      "rateData": 3.6381158,
       "transCur": "ZAR"
     },
     {
@@ -110763,7 +110763,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.8599575,
+      "rateData": 2.8351885,
       "transCur": "ZMW"
     },
     {
@@ -111508,7 +111508,7 @@
     },
     {
       "baseCur": "PHP",
-      "rateData": 2.5397147,
+      "rateData": 2.5177191,
       "transCur": "ZWG"
     },
     {
